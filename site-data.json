@@ -142,49 +142,87 @@
   ],
   "wallOfFame": [
     {
-      "id": "w1",
-      "name": "Beispiel: Dein Unternehmen?",
-      "tier": "platin",
-      "color": "gold",
-      "badge": "Werkbank-Partner",
-      "message": "Hier steht dein Firmenname als echter 3D-Ziegel an unserer Werkstattwand & digital.",
-      "date": "Platzhalter"
-    },
-    {
-      "id": "w2",
-      "name": "Beispiel: Technik-Pate #1",
-      "tier": "amber",
-      "color": "amber",
-      "badge": "GoFundMe",
-      "message": "Richtig starke Aktion für die Jugendlichen!",
-      "date": "Platzhalter"
-    },
-    {
-      "id": "w3",
-      "name": "Beispiel: Familie M.",
-      "tier": "mint",
-      "color": "emerald",
-      "badge": "Ziegel-Pate",
-      "message": "Viel Spaß beim Tüfteln und Reparieren.",
-      "date": "Platzhalter"
-    },
-    {
-      "id": "w4",
-      "name": "Beispiel: Anonymer Spender",
-      "tier": "slate",
-      "color": "slate",
-      "badge": "GoFundMe",
-      "message": "Danke für die Arbeit an beiden Schulen.",
-      "date": "Platzhalter"
-    },
-    {
-      "id": "w5",
-      "name": "Beispiel: Sachspende Laptops",
+      "id": "w1797513863292",
+      "name": "Volksbank Göppingen e.G.",
+      "badge": "250€",
       "tier": "mint",
       "color": "cyan",
-      "badge": "Sachspende",
-      "message": "Alte Technik bekommt eine zweite Chance.",
-      "date": "Platzhalter"
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513830493",
+      "name": "Nina Muckert",
+      "badge": "50€",
+      "tier": "slate",
+      "color": "gold",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513789846",
+      "name": "Natalie Teixeira",
+      "badge": "25€",
+      "tier": "slate",
+      "color": "rose",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513757679",
+      "name": "Philipp Gorges",
+      "badge": "100€",
+      "tier": "slate",
+      "color": "emerald",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513722941",
+      "name": "Familie Czermin",
+      "badge": "20€",
+      "tier": "slate",
+      "color": "gold",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513694668",
+      "name": "Familie Angelus",
+      "badge": "150€",
+      "tier": "slate",
+      "color": "violet",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513655968",
+      "name": "Familie Bolzmann",
+      "badge": "50€",
+      "tier": "slate",
+      "color": "amber",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513626996",
+      "name": "Intersport Britzelmayer",
+      "badge": "50€",
+      "tier": "slate",
+      "color": "cyan",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1",
+      "name": "Häcker Eisenwaren",
+      "tier": "platin",
+      "color": "gold",
+      "badge": "Werkzeugk-Partner",
+      "message": "Wir finden es toll, wenn sich junge Menschen für handwerkliche und technsiche Tätigkeit begeistern",
+      "date": "Dez. 2026"
+    },
+    {
     }
   ]
 }
