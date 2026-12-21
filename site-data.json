@@ -73,7 +73,7 @@
       "id": "r3",
       "phase": "Meilenstein 3",
       "date": "Läuft aktuell",
-      "title": "Kooperation mit dem ReparaturCafé & Sponsor-Ziegel",
+      "title": "Sponsor-Ziegel",
       "desc": "Erste gemeinsame Reparaturen (z. B. Stick-Drift an Gamecontrollern) sowie Design und Testdruck der klemmbausteinkompatiblen Ziegel für unsere Wand.",
       "status": "active"
     },
@@ -100,7 +100,7 @@
       "title": "Wall-of-Fame Sponsor-Ziegel",
       "category": "3d",
       "mediaType": "image",
-      "mediaUrl": "images/sponsorziegel.jpg",
+      "mediaUrl": "images/musterziegel.jpg",
       "summary": "Personalisierte, klemmbaustein-kompatible Steine mit Name oder Logo. Jeder Unterstützer-Ziegel wächst in unserer echten Werkstattwand mit.",
       "specs": "PETG / PLA • 0,20 mm Schicht • Eigenkonstruktion (OpenSCAD)",
       "credit": "3D-Druck AG • Beispielbild-Platzhalter",
