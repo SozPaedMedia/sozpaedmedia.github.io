@@ -7,8 +7,8 @@
   <meta name="description" content="Offene 3D-Druck- und Reparatur-Werkstatt an Michelberg-Gymnasium & Schubart-Realschule Geislingen. Spendenstand, AG-Fortschritt, Projekte & Wall of Fame." />
 
   <!-- Favicon & Homescreen-Icon -->
-  <link rel="icon" type="image/png" href="logo-icon.png?v=1" />
-  <link rel="apple-touch-icon" href="logo-icon.png?v=1" />
+  <link rel="icon" type="image/png" href="logo-icon.png?v=2" />
+  <link rel="apple-touch-icon" href="logo-icon.png?v=2" />
 
   <!-- Link-Vorschau beim Teilen (WhatsApp, E-Mail, Social Media) -->
   <meta property="og:title" content="Soziale MINT- &amp; 3D-Druck-Werkstatt | Campus Geislingen" />
@@ -45,6 +45,35 @@
     }
     .tabular {
       font-variant-numeric: tabular-nums;
+    }
+
+    /* Deckender Header passend zum Seiten-Verlauf, damit mix-blend-multiply ohne weißen Kasten läuft */
+    .site-header {
+      background-color: #faf7f2;
+      background-image:
+        radial-gradient(circle at 8% 0%, rgba(251, 191, 36, 0.22), transparent 36%),
+        radial-gradient(circle at 92% 0%, rgba(52, 211, 153, 0.16), transparent 34%);
+    }
+    .logo-blend {
+      mix-blend-mode: multiply;
+      filter: brightness(1.03) contrast(1.04);
+    }
+
+    /* Weicher Übergang fürs große Hero-Logo in den gepunkteten Hintergrund */
+    .hero-logo-glow {
+      background: radial-gradient(
+        ellipse 54% 54% at 50% 48%,
+        rgba(255, 255, 255, 0.94) 0%,
+        rgba(255, 255, 255, 0.72) 42%,
+        rgba(250, 247, 242, 0.25) 68%,
+        rgba(250, 247, 242, 0) 86%
+      );
+    }
+    .hero-logo-img {
+      mix-blend-mode: multiply;
+      filter: brightness(1.03) contrast(1.04);
+      -webkit-mask-image: radial-gradient(ellipse 98% 98% at 50% 50%, #000 78%, transparent 100%);
+      mask-image: radial-gradient(ellipse 98% 98% at 50% 50%, #000 78%, transparent 100%);
     }
 
     /* Haptischer Klemmbaustein-Look für die Wall of Fame */
@@ -110,14 +139,14 @@
   </div>
 
   <!-- Navigation -->
-  <header class="sticky top-0 z-40 border-b border-stone-200/80 bg-[#faf7f2]/88 backdrop-blur-md">
-    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+  <header class="site-header sticky top-0 z-40 border-b border-stone-200/80">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6">
       <a href="#top" class="group flex items-center gap-3">
-        <span class="relative flex h-11 w-11 shrink-0 items-center justify-center sm:h-12 sm:w-12">
-          <img src="logo-icon.png?v=1"
+        <span class="flex h-12 w-12 shrink-0 items-center justify-center sm:h-14 sm:w-14">
+          <img src="logo-icon.png?v=2"
                alt="Logo Soziale MINT- &amp; 3D-Druck-Werkstatt"
-               onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo.jpg?v=1';}else{this.classList.add('hidden');this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');}"
-               class="h-11 w-11 object-contain mix-blend-multiply transition duration-200 group-hover:scale-105 sm:h-12 sm:w-12" />
+               onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo.jpg?v=2';}else{this.classList.add('hidden');this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');}"
+               class="logo-blend h-12 w-12 object-contain transition duration-200 group-hover:scale-105 sm:h-14 sm:w-14" />
           <span class="hidden h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-amber-300 via-amber-400 to-orange-400 text-stone-950 shadow-sm ring-1 ring-amber-500/25 transition group-hover:scale-105">
             <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 2L4 6.5v11L12 22l8-4.5v-11L12 2z"></path>
@@ -201,11 +230,10 @@
         </div>
 
         <div class="flex justify-center lg:col-span-5 lg:justify-end">
-          <div class="relative flex w-full max-w-[270px] items-center justify-center p-2 sm:max-w-[330px] lg:max-w-[380px]"
-               style="background: radial-gradient(circle, rgba(255,255,255,0.88) 38%, rgba(250,247,242,0) 74%);">
-            <img src="logo.jpg?v=1"
+          <div class="hero-logo-glow flex w-full max-w-[300px] items-center justify-center p-4 sm:max-w-[350px] sm:p-6 lg:max-w-[400px]">
+            <img src="logo.jpg?v=2"
                  alt="Soziale MINT- &amp; 3D-Druck-Werkstatt Campus Geislingen – Miteinander tüfteln, reparieren, bauen"
-                 class="h-auto w-full select-none object-contain mix-blend-multiply" />
+                 class="hero-logo-img h-auto w-full select-none object-contain" />
           </div>
         </div>
       </div>
@@ -378,10 +406,10 @@
   <footer class="border-t border-stone-200/80 bg-white py-8">
     <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-4 text-xs text-stone-500 sm:flex-row sm:items-center sm:px-6">
       <div class="flex items-center gap-2.5">
-        <img src="logo-icon.png?v=1"
+        <img src="logo-icon.png?v=2"
              alt=""
-             onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo.jpg?v=1';}else{this.classList.add('hidden');}"
-             class="h-7 w-7 object-contain mix-blend-multiply" />
+             onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo.jpg?v=2';}else{this.classList.add('hidden');}"
+             class="logo-blend h-7 w-7 object-contain" />
         <span><span class="font-bold text-stone-800">Soziale MINT-Werkstatt</span> • Geislingen an der Steige</span>
       </div>
       <div class="flex flex-wrap items-center gap-4">
