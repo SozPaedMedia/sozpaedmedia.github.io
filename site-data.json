@@ -1,286 +1,1731 @@
-{
-  "meta": {
-    "brand": "Soziale MINT-Werkstatt",
-    "subbrand": "3D-Druck AG • Michelberg-Gymnasium & Schubart-Realschule",
-    "badge": "Schulsozialarbeit • Michelberg-Gymnasium & Schubart-Realschule",
-    "statusDate": "17.12.2026",
-    "gofundmeUrl": "https://gofund.me/14efedac2",
-    "contactEmail": "fabian.teimel@geislingen.de",
-    "association": "Verein der Freunde des Michelberg-Gymnasiums Geislingen e. V.",
-    "raised": 875,
-    "goal": 5000,
-    "donors": 12,
-    "heroHeadline": "Selber bauen statt wegwerfen: unsere offene 3D- & Reparatur-Werkstatt.",
-    "heroText": "In unserer schuleigenen Werkstatt tüfteln Jugendliche klassen- und schulübergreifend mit 3D-Druckern, Lötstationen und CAD. Ohne Hürden, ohne Geldbeutel-Druck – getragen von der Schulsozialarbeit, engagierten Schülern und einer geplanten Kooperation mit dem ReparaturCafé Geislingen.",
-    "stats": [
-      {
-        "label": "Drucker im Einsatz",
-        "value": "1 (Ziel: 3)"
-      },
-      {
-        "label": "Schulen am Campus",
-        "value": "2"
-      },
-      {
-        "label": "Reparierte Geräte",
-        "value": "6+"
-      },
-      {
-        "label": "Gedruckte Sponsor-Ziegel",
-        "value": "Start läuft"
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soziale MINT-Werkstatt | 3D-Druck AG Geislingen</title>
+  <meta name="description" content="Offene 3D-Druck- und Reparatur-Werkstatt an Michelberg-Gymnasium & Schubart-Realschule Geislingen. Spendenstand, AG-Fortschritt, Projekte & Wall of Fame." />
+
+  <!-- Favicon & Homescreen-Icon -->
+  <link rel="icon" type="image/png" href="logo-icon.png?v=2" />
+  <link rel="apple-touch-icon" href="logo-icon.png?v=2" />
+
+  <!-- Link-Vorschau beim Teilen (WhatsApp, E-Mail, Social Media) -->
+  <meta property="og:title" content="Soziale MINT- &amp; 3D-Druck-Werkstatt | Campus Geislingen" />
+  <meta property="og:description" content="Offene 3D-Druck- und Reparatur-Werkstatt an Michelberg-Gymnasium &amp; Schubart-Realschule Geislingen. Spendenstand, AG-Fortschritt, Projekte &amp; Wall of Fame." />
+  <meta property="og:image" content="https://soziale-3d-mint-werkstatt.netlify.app/logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://soziale-3d-mint-werkstatt.netlify.app/" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['system-ui', '-apple-system', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', '"Cascadia Mono"', '"Segoe UI Mono"', 'Menlo', 'Consolas', 'monospace']
+          }
+        }
       }
-    ],
-    "city": "Geislingen an der Steige"
-  },
-  "milestones": [
-    {
-      "amount": 500,
-      "label": "Filament & Werkzeug"
-    },
-    {
-      "amount": 1500,
-      "label": "Lötplätze & 2. Drucker"
-    },
-    {
-      "amount": 2500,
-      "label": "CAD-Arbeitsplätze"
-    },
-    {
-      "amount": 5000,
-      "label": "Vollausbau Werkstatt"
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
     }
-  ],
-  "equipment": [
-    {
-      "title": "3D-Drucker & Filament",
-      "desc": "Zuverlässige FDM-Drucker (u. a. Bambu Lab A1), Ersatzdüsen sowie PLA/PETG für Alltagsteile, Prototypen und Sponsor-Ziegel.",
-      "status": "Spenden werden noch benötigt",
-      "tag": "Fertigung"
-    },
-    {
-      "title": "Lötplätze & Messtechnik",
-      "desc": "Geregelte Lötstationen, Multimeter, Absaugung und Schraubendreher-Sets für Controller- und Kleingeräte-Reparaturen.",
-      "status": "wird noch benötigt",
-      "tag": "Jugend Repair-Café"
-    },
-    {
-      "title": "CAD-Arbeitsplätze",
-      "desc": "Gebrauchte Laptops oder Desktops für Konstruktion in Tinkercad & OpenSCAD – auch Sachspenden sind herzlich willkommen.",
-      "status": "wird noch benötigt",
-      "tag": "Konstruktion"
-    },
-    {
-      "title": "Werkbänke & Ordnung",
-      "desc": "Stabile Arbeitstische, Sortimentskästen und Platz für unsere echte Wall of Fame direkt an der Werkstattwand.",
-      "status": "wird noch benötigt",
-      "tag": "Raum"
+    body {
+      background-color: #faf7f2;
+      color: #292524;
+      background-image:
+        radial-gradient(circle at 8% 6%, rgba(251, 191, 36, 0.22), transparent 36%),
+        radial-gradient(circle at 92% 10%, rgba(52, 211, 153, 0.16), transparent 34%),
+        radial-gradient(rgba(120, 113, 108, 0.16) 1px, transparent 1px);
+      background-size: auto, auto, 24px 24px;
     }
-  ],
-  "roadmap": [
-    {
-      "id": "r1",
-      "phase": "Meilenstein 1",
-      "date": "Frühjahr 2026",
-      "title": "Startschuss der 3D-Druck AG",
-      "desc": "Der erste Drucker BambuLab A1 läuft am Campus. Jugendliche lernen in Kleingruppen vom ersten Modell in Tinkercad bis zum fertigen Druckteil.",
-      "status": "done"
-    },
-    {
-      "id": "r2",
-      "phase": "Meilenstein 2",
-      "date": "Dezember 2026",
-      "title": "Launch der GoFundMe-Kampagne",
-      "desc": "Bündelung aller Spenden über den Förderverein – starker Start mit bereits 875 € aus den ersten 12 Spenden.",
-      "status": "done"
-    },
-    {
-      "id": "r3",
-      "phase": "Meilenstein 3",
-      "date": "Läuft aktuell",
-      "title": "Kooperation mit dem Vereinen, Werkstätten & Sponsor-Ziegel",
-      "desc": "Erste gemeinsame Reparaturen (z. B. Stick-Drift an Gamecontrollern) sowie Design und Testdruck der klemmbausteinkompatiblen Ziegel für unsere Wand.",
-      "status": "plan"
-    },
-    {
-      "id": "r4",
-      "phase": "Meilenstein 4",
-      "date": "2027",
-      "title": "Ausbau auf mehrere Druck- & Lötplätze",
-      "desc": "Sobald weitere Spenden eingehen, rüsten wir Schritt für Schritt nach – ohne Leerlauf, jeder Euro geht direkt in Nutzwert für die Kids.",
-      "status": "plan"
-    },
-    {
-      "id": "r5",
-      "phase": "Meilenstein 5",
-      "date": "2027",
-      "title": "Offene Werkstattzeiten & Peer-Mentoring",
-      "desc": "Erfahrene Jugendliche helfen Jüngeren bei eigenen Projekten und Reparaturen – offener Anlaufpunkt für beide Schulen am Campus.",
-      "status": "in Planung"
+    .tabular {
+      font-variant-numeric: tabular-nums;
     }
-  ],
-  "projects": [
-    {
-      "id": "p1",
-      "title": "Wall-of-Fame Sponsor-Ziegel",
-      "category": "3d",
-      "mediaType": "image",
-      "mediaUrl": "images/musterziegel.jpg",
-      "summary": "Personalisierte, klemmbaustein-kompatible Steine mit Name oder Logo. Jeder Unterstützer-Ziegel wächst in unserer echten Werkstattwand mit.",
-      "specs": "PETG / PLA • 0,20 mm Schicht • Eigenkonstruktion (OpenSCAD)",
-      "credit": "3D-Druck AG • Beispielbild-Platzhalter",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "p2",
-      "title": "Controller Stick-Drift Reparatur",
-      "category": "repair",
-      "mediaType": "image",
-      "mediaUrl": "images/stickdrift.jpg",
-      "summary": "Statt einen kaputten Gamecontroller für 70 € neu zu kaufen: öffnen, Kontakte prüfen, Stick-Modul wechseln und wieder zocken.",
-      "specs": "Lötplatz • Feinmechanik • Kooperation ReparaturCafé",
-      "credit": "Werkstatt-Team • Beispiel-Eintrag",
-      "date": "Herbst 2026"
-    },
-    {
-      "id": "p3",
-      "title": "Alltagshelfer & Ersatzteile auf Maß",
-      "category": "school",
-      "mediaType": "image",
-      "mediaUrl": "images/alltagshelfer.jpg",
-      "summary": "Abgebrochene Halterungen, Schutzkappen oder individuelle Reglerknöpfe: ausmessen, nachkonstruieren und passgenau drucken.",
-      "specs": "Tinkercad / OpenSCAD • FDM-Druck • Nachhaltigkeit live",
-      "credit": "Schülerprojekt • Beispiel-Eintrag",
-      "date": "2026"
-    },
-    {
-      "id": "p4",
-      "title": "Drucker-Zeitraffer (Video-Platzhalter)",
-      "category": "video",
-      "mediaType": "video",
-      "mediaUrl": "",
-      "summary": "Hier kannst du einfach einen YouTube-Link (wird datenschutzfreundlich über youtube-nocookie eingebunden) oder eine lokale Datei wie videos/timelapse.mp4 hinterlegen.",
-      "specs": "MP4 / YouTube • Datenschutz-Einbettung",
-      "credit": "AG-Doku • Video noch verknüpfen",
-      "date": "Demnächst"
+
+    /* Deckender Header passend zum Seiten-Verlauf, damit mix-blend-multiply ohne weißen Kasten läuft */
+    .site-header {
+      background-color: #faf7f2;
+      background-image:
+        radial-gradient(circle at 8% 0%, rgba(251, 191, 36, 0.22), transparent 36%),
+        radial-gradient(circle at 92% 0%, rgba(52, 211, 153, 0.16), transparent 34%);
     }
-  ],
-  "wallOfFame": [
-    {
-      "id": "w1797513863292",
-      "name": "Volksbank Göppingen e.G.",
-      "badge": "250€",
-      "tier": "mint",
-      "color": "cyan",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513830493",
-      "name": "Nina Muckert",
-      "badge": "50€",
-      "tier": "slate",
-      "color": "gold",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513789846",
-      "name": "Natalie Teixeira",
-      "badge": "25€",
-      "tier": "slate",
-      "color": "rose",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513757679",
-      "name": "Philipp Gorges",
-      "badge": "100€",
-      "tier": "slate",
-      "color": "emerald",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513722941",
-      "name": "Familie Czermin",
-      "badge": "20€",
-      "tier": "slate",
-      "color": "gold",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513694668",
-      "name": "Familie Angelus",
-      "badge": "150€",
-      "tier": "slate",
-      "color": "violet",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513655968",
-      "name": "Familie Bolzmann",
-      "badge": "50€",
-      "tier": "slate",
-      "color": "amber",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513626996",
-      "name": "Intersport Britzelmayer",
-      "badge": "50€",
-      "tier": "slate",
-      "color": "cyan",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1",
-      "name": "Häcker Eisenwaren",
-      "tier": "platin",
-      "color": "gold",
-      "badge": "Werkzeugk-Partner",
-      "message": "Wir finden es toll, wenn sich junge Menschen für handwerkliche und technsiche Tätigkeit begeistern",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w2",
-      "name": "Beispiel: Technik-Pate #1",
-      "tier": "amber",
-      "color": "amber",
-      "badge": "GoFundMe",
-      "message": "Richtig starke Aktion für die Jugendlichen!",
-      "date": "Platzhalter"
-    },
-    {
-      "id": "w3",
-      "name": "Beispiel: Familie M.",
-      "tier": "mint",
-      "color": "emerald",
-      "badge": "Ziegel-Pate",
-      "message": "Viel Spaß beim Tüfteln und Reparieren.",
-      "date": "Platzhalter"
-    },
-    {
-      "id": "w4",
-      "name": "Beispiel: Anonymer Spender",
-      "tier": "slate",
-      "color": "slate",
-      "badge": "GoFundMe",
-      "message": "Danke für die Arbeit an beiden Schulen.",
-      "date": "Platzhalter"
-    },
-    {
-      "id": "w5",
-      "name": "Beispiel: Sachspende Laptops",
-      "tier": "mint",
-      "color": "cyan",
-      "badge": "Sachspende",
-      "message": "Alte Technik bekommt eine zweite Chance.",
-      "date": "Platzhalter"
+    .logo-blend {
+      mix-blend-mode: multiply;
+      filter: brightness(1.03) contrast(1.04);
     }
-  ]
-}
+
+    /* Weicher Übergang fürs große Hero-Logo in den gepunkteten Hintergrund */
+    .hero-logo-glow {
+      background: radial-gradient(
+        ellipse 54% 54% at 50% 48%,
+        rgba(255, 255, 255, 0.94) 0%,
+        rgba(255, 255, 255, 0.72) 42%,
+        rgba(250, 247, 242, 0.25) 68%,
+        rgba(250, 247, 242, 0) 86%
+      );
+    }
+    .hero-logo-img {
+      mix-blend-mode: multiply;
+      filter: brightness(1.03) contrast(1.04);
+      -webkit-mask-image: radial-gradient(ellipse 98% 98% at 50% 50%, #000 78%, transparent 100%);
+      mask-image: radial-gradient(ellipse 98% 98% at 50% 50%, #000 78%, transparent 100%);
+    }
+
+    /* Haptischer Klemmbaustein-Look für die Wall of Fame */
+    .brick-card {
+      position: relative;
+      border-radius: 1.25rem;
+      box-shadow: 0 4px 0 rgba(28, 25, 23, 0.06), 0 12px 26px -14px rgba(28, 25, 23, 0.16);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .brick-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 7px 0 rgba(28, 25, 23, 0.07), 0 18px 30px -14px rgba(28, 25, 23, 0.22);
+    }
+    .brick-studs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .brick-stud {
+      width: 17px;
+      height: 17px;
+      border-radius: 9999px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.28));
+      border: 1px solid rgba(28, 25, 23, 0.09);
+      box-shadow:
+        inset 0 2px 2px rgba(255, 255, 255, 0.85),
+        inset 0 -2px 3px rgba(28, 25, 23, 0.1),
+        0 2px 3px rgba(28, 25, 23, 0.12);
+    }
+
+    .progress-stripe {
+      background-image: linear-gradient(
+        -45deg,
+        rgba(255, 255, 255, 0.28) 25%,
+        transparent 25%,
+        transparent 50%,
+        rgba(255, 255, 255, 0.28) 50%,
+        rgba(255, 255, 255, 0.28) 75%,
+        transparent 75%,
+        transparent
+      );
+      background-size: 24px 24px;
+      animation: moveStripes 2.6s linear infinite;
+    }
+    @keyframes moveStripes {
+      0% { background-position: 0 0; }
+      100% { background-position: 24px 0; }
+    }
+    dialog::backdrop {
+      background: rgba(41, 37, 36, 0.55);
+      backdrop-filter: blur(5px);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-amber-200 selection:text-stone-900">
+
+  <!-- Versteckter Datei-Wähler für lokale Vorschau & JSON-Import -->
+  <input id="json-file-input" type="file" accept=".json,application/json" class="hidden" />
+
+  <!-- Hinweis-Leiste (erscheint NUR bei lokalem Entwurf oder Offline-/file://-Öffnung) -->
+  <div id="status-banner" class="hidden border-b border-amber-300 bg-amber-100 px-4 py-2.5 text-xs text-amber-950">
+    <div id="status-banner-inner" class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header sticky top-0 z-40 border-b border-stone-200/80">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6">
+      <a href="#top" class="group flex items-center gap-3">
+        <span class="flex h-12 w-12 shrink-0 items-center justify-center sm:h-14 sm:w-14">
+          <img src="logo-icon.png?v=2"
+               alt="Logo Soziale MINT- &amp; 3D-Druck-Werkstatt"
+               onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo.jpg?v=2';}else{this.classList.add('hidden');this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');}"
+               class="logo-blend h-12 w-12 object-contain transition duration-200 group-hover:scale-105 sm:h-14 sm:w-14" />
+          <span class="hidden h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-amber-300 via-amber-400 to-orange-400 text-stone-950 shadow-sm ring-1 ring-amber-500/25 transition group-hover:scale-105">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2L4 6.5v11L12 22l8-4.5v-11L12 2z"></path>
+              <path d="M12 22V11.5"></path>
+              <path d="M20 6.5l-8 5-8-5"></path>
+            </svg>
+          </span>
+        </span>
+        <div class="leading-tight">
+          <div id="nav-brand" class="text-sm font-extrabold tracking-tight text-stone-900 sm:text-base">Soziale MINT-Werkstatt</div>
+          <div id="nav-sub" class="hidden text-[11px] font-medium text-stone-500 sm:block">3D-Druck AG • Geislingen</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-1 text-sm font-semibold text-stone-600 md:flex">
+        <a href="#spenden" class="rounded-full px-3 py-1.5 transition hover:bg-amber-100/80 hover:text-stone-900">Spendenstand</a>
+        <a href="#fortschritt" class="rounded-full px-3 py-1.5 transition hover:bg-amber-100/80 hover:text-stone-900">AG-Fortschritt</a>
+        <a href="#projekte" class="rounded-full px-3 py-1.5 transition hover:bg-amber-100/80 hover:text-stone-900">Projekte</a>
+        <a href="#wall" class="rounded-full px-3 py-1.5 transition hover:bg-amber-100/80 hover:text-stone-900">Wall of Fame</a>
+        <a href="#mitmachen" class="rounded-full px-3 py-1.5 transition hover:bg-amber-100/80 hover:text-stone-900">Mitmachen</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a id="nav-cta" href="https://gofund.me/14efedac2" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-4 py-2 text-xs font-extrabold text-stone-950 shadow-sm shadow-amber-500/20 transition hover:bg-amber-300 sm:px-5 sm:text-sm">
+          <span>Spenden</span>
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M7 7h10v10"></path></svg>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Menü öffnen"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-stone-200 bg-white text-stone-700 shadow-sm md:hidden">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-stone-200 bg-[#faf7f2] px-4 py-3 md:hidden">
+      <div class="flex flex-col gap-1 text-sm font-semibold text-stone-700">
+        <a href="#spenden" class="rounded-xl px-3 py-2.5 hover:bg-amber-100/70">Spendenstand</a>
+        <a href="#fortschritt" class="rounded-xl px-3 py-2.5 hover:bg-amber-100/70">AG-Fortschritt</a>
+        <a href="#projekte" class="rounded-xl px-3 py-2.5 hover:bg-amber-100/70">Projekte</a>
+        <a href="#wall" class="rounded-xl px-3 py-2.5 hover:bg-amber-100/70">Wall of Fame</a>
+        <a href="#mitmachen" class="rounded-xl px-3 py-2.5 hover:bg-amber-100/70">Mitmachen</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero + Logo + Spenden-Widget -->
+    <section id="spenden" class="mx-auto max-w-6xl px-4 pb-16 pt-8 sm:px-6 sm:pt-12">
+      <!-- Zeile 1: Text & Buttons links, Hauptlogo rechts -->
+      <div class="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
+        <div class="lg:col-span-7">
+          <div class="mb-5 inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3.5 py-1.5 text-xs font-bold text-emerald-900 shadow-sm">
+            <span class="h-2 w-2 animate-pulse rounded-full bg-emerald-500"></span>
+            <span id="hero-badge">Schulsozialarbeit • Michelberg-Gymnasium &amp; Schubart-Realschule</span>
+          </div>
+
+          <h1 id="hero-headline" class="text-3xl font-extrabold leading-[1.1] tracking-tight text-stone-900 sm:text-5xl">
+            Selber bauen statt wegwerfen: unsere offene 3D- &amp; Reparatur-Werkstatt.
+          </h1>
+
+          <p id="hero-text" class="mt-5 max-w-2xl text-base leading-relaxed text-stone-600 sm:text-lg">
+            Daten werden aus <code class="rounded bg-amber-100 px-1.5 py-0.5 font-mono text-sm text-amber-900">site-data.json</code> geladen …
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a id="hero-cta" href="https://gofund.me/14efedac2" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 rounded-full bg-amber-400 px-6 py-3.5 text-sm font-extrabold text-stone-950 shadow-md shadow-amber-500/25 transition hover:-translate-y-0.5 hover:bg-amber-300">
+              Auf GoFundMe unterstützen
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+            <a href="#projekte"
+               class="inline-flex items-center gap-2 rounded-full border border-stone-300 bg-white px-5 py-3.5 text-sm font-bold text-stone-800 shadow-sm transition hover:border-stone-400 hover:bg-stone-50">
+              Projekte ansehen
+            </a>
+            <a href="#wall"
+               class="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-5 py-3.5 text-sm font-bold text-emerald-900 transition hover:bg-emerald-100">
+              Wall of Fame
+            </a>
+          </div>
+        </div>
+
+        <div class="flex justify-center lg:col-span-5 lg:justify-end">
+          <div class="hero-logo-glow flex w-full max-w-[300px] items-center justify-center p-4 sm:max-w-[350px] sm:p-6 lg:max-w-[400px]">
+            <img src="logo.jpg?v=2"
+                 alt="Soziale MINT- &amp; 3D-Druck-Werkstatt Campus Geislingen – Miteinander tüfteln, reparieren, bauen"
+                 class="hero-logo-img h-auto w-full select-none object-contain" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Zeile 2: Vollbreite Spendenstand-Karte (2-Spalten-Aufteilung) -->
+      <div class="relative mt-8 overflow-hidden rounded-3xl border border-stone-200/90 bg-white p-6 shadow-xl shadow-stone-900/5 sm:p-7">
+        <div class="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-amber-200/45 blur-2xl"></div>
+        <div class="pointer-events-none absolute -bottom-12 -left-10 h-32 w-32 rounded-full bg-emerald-200/35 blur-2xl"></div>
+
+        <div class="relative grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-8">
+          <div class="lg:col-span-7">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-orange-700">
+                <span class="h-2 w-2 rounded-full bg-orange-500"></span>
+                Spendenstand
+              </span>
+              <span id="status-date" class="rounded-full bg-stone-100 px-3 py-1 text-[11px] font-semibold text-stone-600">Lädt …</span>
+            </div>
+
+            <div class="mt-4 flex items-baseline justify-between gap-3">
+              <div>
+                <div id="fund-raised" class="tabular text-4xl font-extrabold tracking-tight text-stone-900 sm:text-[2.65rem]">– €</div>
+                <div class="mt-1 text-sm text-stone-500">von <span id="fund-goal" class="tabular font-bold text-stone-800">– €</span> Ziel erreicht</div>
+              </div>
+              <div class="text-right">
+                <div id="fund-pct" class="tabular text-2xl font-extrabold text-emerald-700">– %</div>
+                <div id="fund-donors" class="text-xs font-medium text-stone-500">– Unterstützer:innen</div>
+              </div>
+            </div>
+
+            <div class="mt-5">
+              <div class="h-4 w-full overflow-hidden rounded-full bg-stone-100 ring-1 ring-inset ring-stone-200">
+                <div id="fund-bar" class="progress-stripe h-full rounded-full bg-gradient-to-r from-amber-400 via-orange-400 to-emerald-500 transition-all duration-700" style="width: 0%"></div>
+              </div>
+              <div id="fund-remaining" class="tabular mt-2 text-xs font-medium text-stone-600">Aktualisiere Stand …</div>
+            </div>
+
+            <div class="mt-5 flex flex-col gap-2.5 sm:flex-row">
+              <a id="card-cta" href="https://gofund.me/14efedac2" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-emerald-700 px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-800">
+                Jetzt Ziegel sichern
+              </a>
+              <button id="share-btn" type="button"
+                      class="inline-flex items-center justify-center gap-1.5 rounded-full border border-stone-200 bg-stone-100 px-5 py-3 text-sm font-semibold text-stone-800 transition hover:bg-stone-200">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                <span>Teilen</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-col justify-between gap-4 border-t border-stone-100 pt-5 lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+            <div id="fund-milestones" class="space-y-2.5"></div>
+
+            <div class="rounded-2xl border border-emerald-200/80 bg-emerald-50/80 p-3.5 text-xs leading-relaxed text-stone-700">
+              <strong class="text-emerald-950">Transparent &amp; steuerlich absetzbar:</strong> Die Abwicklung und Spendenbescheinigungen laufen über den
+              <span id="fund-association" class="font-bold text-emerald-900">Verein der Freunde des Michelberg-Gymnasiums Geislingen e. V.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zeile 3: Die 4 Info-Kacheln -->
+      <div id="hero-stats" class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4"></div>
+
+      <div class="mt-16">
+        <div class="mb-6 flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <p class="text-xs font-extrabold uppercase tracking-wider text-orange-700">Mittelverwendung</p>
+            <h2 class="mt-1 text-2xl font-extrabold tracking-tight text-stone-900 sm:text-3xl">Was schon in der Werkstatt steht – und was noch fehlt</h2>
+          </div>
+        </div>
+        <div id="equipment-grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+      </div>
+    </section>
+
+    <!-- AG-Fortschritt / Roadmap -->
+    <section id="fortschritt" class="border-y border-stone-200/80 bg-white/80 py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="max-w-2xl">
+          <p class="text-xs font-extrabold uppercase tracking-wider text-emerald-700">Werkstatt-Logbuch</p>
+          <h2 class="mt-1 text-3xl font-extrabold tracking-tight text-stone-900">Fortschritt der 3D-Druck AG</h2>
+          <p class="mt-2.5 text-stone-600">
+            Es geht nicht nur ums Spenden sammeln, sondern darum, was die Jugendlichen jede Woche daraus machen. Hier halten wir unsere Etappen fest.
+          </p>
+        </div>
+
+        <div id="roadmap-list" class="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- Projekte Galerie -->
+    <section id="projekte" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-wider text-orange-700">Werkbank-Galerie</p>
+          <h2 class="mt-1 text-3xl font-extrabold tracking-tight text-stone-900">Projekte, Prototypen &amp; Videos</h2>
+          <p class="mt-2 max-w-xl text-stone-600">
+            Tippe auf eine Karte für die Großansicht, Material-Infos oder den Video-Player.
+          </p>
+        </div>
+        <div id="project-filters" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <div id="projects-grid" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </section>
+
+    <!-- Wall of Fame -->
+    <section id="wall" class="border-t border-stone-200/80 bg-[#f3ede2]/85 py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
+          <div class="max-w-2xl">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-orange-700">Unser Dankeschön</p>
+            <h2 class="mt-1 text-3xl font-extrabold tracking-tight text-stone-900">Die Wall of Fame</h2>
+            <p class="mt-2.5 text-stone-600">
+              Wer uns unterstützt, bekommt einen eigenen 3D-gedruckten Klemmbaustein-Ziegel an unserer echten Werkstattwand – und auf Wunsch auch hier digital.
+            </p>
+          </div>
+          <div class="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+            <div class="relative">
+              <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.3-4.3"></path></svg>
+              <input id="wall-search" type="search" placeholder="Name oder Betrieb suchen..."
+                     class="w-full rounded-full border border-stone-300 bg-white py-2.5 pl-10 pr-4 text-sm text-stone-800 placeholder-stone-400 shadow-sm focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-200 sm:w-60" />
+            </div>
+            <select id="wall-tier-filter" aria-label="Stufe filtern"
+                    class="rounded-full border border-stone-300 bg-white px-4 py-2.5 text-sm font-medium text-stone-700 shadow-sm focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-200">
+              <option value="all">Alle Ziegel-Stufen</option>
+              <option value="platin">Werkbank-Partner</option>
+              <option value="amber">Technik-Pate</option>
+              <option value="mint">Ziegel-Pate</option>
+              <option value="slate">Supporter</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="wall-grid" class="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+
+        <p class="mt-7 text-xs text-stone-500">
+          Datenschutz-Hinweis: Auf der Wall of Fame nennen wir nur Personen und Betriebe, die der Veröffentlichung ausdrücklich zugestimmt haben. Lieber anonym unterstützen? Schreib es einfach bei GoFundMe dazu.
+        </p>
+      </div>
+    </section>
+
+    <!-- Mitmachen / Sachspenden -->
+    <section id="mitmachen" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+      <div class="overflow-hidden rounded-[2rem] border border-amber-200/90 bg-gradient-to-br from-amber-100 via-orange-50 to-emerald-50 p-7 shadow-lg shadow-amber-900/5 sm:p-11">
+        <div class="grid items-center gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-8">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-emerald-800">Mitmachen</p>
+            <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-stone-900 sm:text-3xl">Geldspende, alter Laptop oder kurz vorbeischauen?</h2>
+            <p class="mt-3 max-w-2xl text-stone-700">
+              Nicht jede Hilfe läuft über Geld. Ob funktionierender Laptop für CAD, ausgemustertes Werkzeug, eine Werkbank oder ein Betrieb mit Lust auf einen eigenen Sponsor-Ziegel – melde dich einfach kurz bei mir.
+            </p>
+          </div>
+          <div class="flex flex-col gap-3 lg:col-span-4">
+            <a id="join-gofundme" href="https://gofund.me/14efedac2" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 rounded-full bg-amber-400 px-6 py-3.5 text-sm font-extrabold text-stone-950 shadow-md shadow-amber-500/20 transition hover:bg-amber-300">
+              Direkt auf GoFundMe spenden
+            </a>
+            <a id="join-mail" href="mailto:fabian.teimel@geislingen.de?subject=Anfrage%20Soziale%20MINT-Werkstatt"
+               class="inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 bg-white px-6 py-3.5 text-sm font-bold text-stone-800 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-50">
+              Sachspende / Kontakt per Mail
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-stone-200/80 bg-white py-8">
+    <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-4 text-xs text-stone-500 sm:flex-row sm:items-center sm:px-6">
+      <div class="flex items-center gap-2.5">
+        <img src="logo-icon.png?v=2"
+             alt=""
+             onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo.jpg?v=2';}else{this.classList.add('hidden');}"
+             class="logo-blend h-7 w-7 object-contain" />
+        <span><span class="font-bold text-stone-800">Soziale MINT-Werkstatt</span> • Geislingen an der Steige</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <button type="button" data-open-dialog="impressum-dialog" class="font-medium transition hover:text-stone-900">Impressum</button>
+        <button type="button" data-open-dialog="datenschutz-dialog" class="font-medium transition hover:text-stone-900">Datenschutz</button>
+        <button type="button" id="open-admin-btn" class="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-stone-100 px-3 py-1.5 text-[11px] font-semibold text-stone-600 transition hover:border-amber-300 hover:bg-amber-50 hover:text-amber-900" title="Pflege-Modus (Strg+Shift+E)">
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          Pflege-Modus
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Projekt-Lightbox Modal -->
+  <dialog id="project-dialog" class="w-full max-w-3xl overflow-hidden rounded-3xl border border-stone-200 bg-white p-0 text-stone-800 shadow-2xl">
+    <div id="project-dialog-body"></div>
+  </dialog>
+
+  <!-- Impressum Modal -->
+  <dialog id="impressum-dialog" class="max-h-[85vh] w-full max-w-xl overflow-y-auto rounded-3xl border border-stone-200 bg-white p-6 text-stone-700 shadow-2xl sm:p-7">
+    <div class="flex items-start justify-between gap-4">
+      <h3 class="text-xl font-extrabold text-stone-900">Impressum</h3>
+      <button type="button" data-close-dialog class="rounded-full p-1.5 text-stone-400 transition hover:bg-stone-100 hover:text-stone-800" aria-label="Schließen">✕</button>
+    </div>
+    <div class="mt-4 space-y-3 text-sm leading-relaxed text-stone-600">
+      <p>
+        <strong class="text-stone-900">Angaben gemäß § 5 DDG:</strong><br />
+        Fabian Teimel<br />
+        Staubstraße 50<br />
+        73312 Geislingen an der Steige
+      </p>
+      <p>
+        <strong class="text-stone-900">Kontakt:</strong><br />
+        E-Mail: <a href="mailto:fabian.teimel@geislingen.de" class="font-semibold text-orange-700 hover:underline">fabian.teimel@geislingen.de</a><br />
+        Telefon: <a href="tel:+4915785003406" class="font-semibold text-orange-700 hover:underline">0157 85003406</a>
+      </p>
+      <p>
+        <strong class="text-stone-900">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV:</strong><br />
+        Fabian Teimel<br />
+        Staubstraße 50<br />
+        73312 Geislingen an der Steige
+      </p>
+      <p>
+        <strong class="text-stone-900">Spendenabwicklung:</strong><br />
+        Verein der Freunde des Michelberg-Gymnasiums Geislingen e. V.
+      </p>
+    </div>
+  </dialog>
+
+  <!-- Datenschutz Modal -->
+  <dialog id="datenschutz-dialog" class="max-h-[85vh] w-full max-w-xl overflow-y-auto rounded-3xl border border-stone-200 bg-white p-6 text-stone-700 shadow-2xl sm:p-7">
+    <div class="flex items-start justify-between gap-4">
+      <h3 class="text-xl font-extrabold text-stone-900">Datenschutzerklärung</h3>
+      <button type="button" data-close-dialog class="rounded-full p-1.5 text-stone-400 transition hover:bg-stone-100 hover:text-stone-800" aria-label="Schließen">✕</button>
+    </div>
+    <div class="mt-4 space-y-3 text-sm leading-relaxed text-stone-600">
+      <p>
+        <strong class="text-stone-900">1. Verantwortliche Stelle:</strong><br />
+        Fabian Teimel<br />
+        Staubstraße 50<br />
+        73312 Geislingen an der Steige<br />
+        E-Mail: <a href="mailto:fabian.teimel@geislingen.de" class="font-semibold text-orange-700 hover:underline">fabian.teimel@geislingen.de</a><br />
+        Telefon: <a href="tel:+4915785003406" class="font-semibold text-orange-700 hover:underline">0157 85003406</a>
+      </p>
+      <p>
+        <strong class="text-stone-900">2. Hosting (Netlify):</strong><br />
+        Diese Website wird bei Netlify, Inc. (USA) gehostet. Beim Aufruf fallen technisch notwendige Verbindungsdaten an (z. B. IP-Adresse, Zeitpunkt, Browsertyp), um die Seite stabil und sicher auszuliefern (Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO).
+      </p>
+      <p>
+        <strong class="text-stone-900">3. Gestaltung &amp; Schriften:</strong><br />
+        Die Schriften werden direkt über die System-Schriften deines Geräts dargestellt – es erfolgt keine Verbindung zu Google Fonts. Für die Seitengestaltung wird aktuell Tailwind CSS über das Content Delivery Network (cdn.tailwindcss.com) geladen; dabei wird technisch bedingt deine IP-Adresse an den Anbieter übermittelt (Art. 6 Abs. 1 lit. f DSGVO).
+      </p>
+      <p>
+        <strong class="text-stone-900">4. Externe Links &amp; Videos:</strong><br />
+        Ein Klick auf Spenden-Buttons führt dich auf die externe Plattform GoFundMe; ab dort gelten deren Datenschutzbestimmungen. Eingebettete YouTube-Videos werden im erweiterten Datenschutzmodus (<em>youtube-nocookie.com</em>) erst geladen, wenn du gezielt eine Video-Projektkarte öffnest – dabei werden Daten an Google/YouTube übertragen.
+      </p>
+      <p>
+        <strong class="text-stone-900">5. Wall of Fame &amp; Fotos:</strong><br />
+        Auf der Wall of Fame nennen wir ausschließlich Namen, Firmen oder Initialen von Unterstützern mit entsprechender Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Projektfotos zeigen Technik und Ergebnisse; Personen sind nur mit geklärter Einwilligung erkennbar. Ein Widerruf ist jederzeit formlos per Mail möglich.
+      </p>
+      <p>
+        <strong class="text-stone-900">6. Kontakt per E-Mail oder Telefon:</strong><br />
+        Wenn du uns per E-Mail oder telefonisch kontaktierst (z. B. wegen einer Sachspende), verarbeiten wir deine Angaben ausschließlich zur Bearbeitung der Anfrage (Art. 6 Abs. 1 lit. b bzw. f DSGVO).
+      </p>
+      <p>
+        <strong class="text-stone-900">7. Deine Rechte:</strong><br />
+        Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch sowie auf Beschwerde bei der zuständigen Aufsichtsbehörde (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Baden-Württemberg).
+      </p>
+    </div>
+  </dialog>
+
+  <!-- Pflege-Modus Modal -->
+  <dialog id="admin-dialog" class="max-h-[90vh] w-full max-w-3xl overflow-hidden rounded-3xl border border-stone-200 bg-[#faf7f2] p-0 text-stone-800 shadow-2xl">
+    <div class="flex items-center justify-between border-b border-stone-200 bg-white px-5 py-4">
+      <div>
+        <h3 class="text-lg font-extrabold text-stone-900">Pflege-Modus (Lokal)</h3>
+        <p class="text-xs text-stone-500">Änderungen siehst du sofort im Browser. Danach unter „Export“ als <code class="rounded bg-amber-100 px-1 text-amber-900">site-data.json</code> herunterladen oder für GitHub kopieren.</p>
+      </div>
+      <button type="button" data-close-dialog class="rounded-full p-1.5 text-stone-400 hover:bg-stone-100 hover:text-stone-800" aria-label="Schließen">✕</button>
+    </div>
+
+    <div class="flex flex-wrap gap-1.5 border-b border-stone-200 bg-stone-100/80 px-4 py-2.5 text-xs font-bold">
+      <button type="button" data-admin-tab="meta" class="admin-tab rounded-full bg-amber-400 px-3.5 py-1.5 text-stone-950">Spenden &amp; Basis</button>
+      <button type="button" data-admin-tab="texts" class="admin-tab rounded-full px-3.5 py-1.5 text-stone-600 hover:bg-white">Texte &amp; Meilensteine</button>
+      <button type="button" data-admin-tab="equipment" class="admin-tab rounded-full px-3.5 py-1.5 text-stone-600 hover:bg-white">Mittelverwendung</button>
+      <button type="button" data-admin-tab="roadmap" class="admin-tab rounded-full px-3.5 py-1.5 text-stone-600 hover:bg-white">AG-Fortschritt</button>
+      <button type="button" data-admin-tab="projects" class="admin-tab rounded-full px-3.5 py-1.5 text-stone-600 hover:bg-white">Projekte</button>
+      <button type="button" data-admin-tab="wall" class="admin-tab rounded-full px-3.5 py-1.5 text-stone-600 hover:bg-white">Wall of Fame</button>
+      <button type="button" data-admin-tab="export" class="admin-tab rounded-full px-3.5 py-1.5 text-emerald-800 hover:bg-white">Export / Import</button>
+    </div>
+
+    <div id="admin-content" class="max-h-[68vh] overflow-y-auto p-5 text-sm"></div>
+  </dialog>
+
+  <div id="toast" class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-full bg-stone-900 px-5 py-2.5 text-sm font-semibold text-white opacity-0 shadow-xl transition duration-200"></div>
+
+  <script>
+    (() => {
+      const STORAGE_KEY = 'mint_werkstatt_draft_v2';
+      const DATA_URL = './site-data.json';
+
+      const EMPTY_DATA = {
+        meta: {
+          brand: 'Soziale MINT-Werkstatt',
+          subbrand: '3D-Druck AG • Geislingen',
+          badge: 'Schulsozialarbeit • Michelberg-Gymnasium & Schubart-Realschule',
+          statusDate: '–',
+          gofundmeUrl: 'https://gofund.me/14efedac2',
+          contactEmail: 'fabian.teimel@geislingen.de',
+          association: 'Verein der Freunde des Michelberg-Gymnasiums Geislingen e. V.',
+          raised: 0,
+          goal: 5000,
+          donors: 0,
+          heroHeadline: 'Selber bauen statt wegwerfen: unsere offene 3D- & Reparatur-Werkstatt.',
+          heroText: 'Noch keine site-data.json geladen. Auf GitHub/Netlify passiert das automatisch – lokal wähle sie oben kurz aus.',
+          stats: []
+        },
+        milestones: [],
+        equipment: [],
+        roadmap: [],
+        projects: [],
+        wallOfFame: []
+      };
+
+      const esc = (str) => String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+
+      const safeUrl = (url) => {
+        const u = String(url ?? '').trim();
+        if (!u) return '';
+        if (/^(https?:|mailto:|images\/|videos\/|\.\/)/i.test(u)) return u;
+        if (!u.includes(':')) return u;
+        return '#';
+      };
+
+      const toYoutubeNoCookie = (url) => {
+        const u = String(url ?? '').trim();
+        const m = u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/|youtube(?:-nocookie)?\.com\/embed\/)([A-Za-z0-9_-]{6,})/);
+        return m ? `https://www.youtube-nocookie.com/embed/${m[1]}` : '';
+      };
+
+      const euro = (num) => {
+        const n = Number(num) || 0;
+        return new Intl.NumberFormat('de-DE', { maximumFractionDigits: 0 }).format(n) + ' €';
+      };
+
+      const todayDE = () =>
+        new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }).format(new Date());
+
+      const placeholderSvg = (label = 'Foto folgt') => {
+        const safeLabel = esc(String(label).slice(0, 42));
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+          `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f7f1e6"/>
+                <stop offset="100%" stop-color="#ece3d3"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="500" fill="url(#g)"/>
+            <g stroke="#dfd4c0" stroke-width="1">
+              <path d="M0 100H800M0 200H800M0 300H800M0 400H800M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+            </g>
+            <circle cx="400" cy="218" r="64" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" opacity="0.9"/>
+            <g fill="none" stroke="#d97706" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(364,177)">
+              <polygon points="36,0 72,20 72,62 36,82 0,62 0,20"/>
+              <line x1="36" y1="41" x2="36" y2="82"/>
+              <polyline points="0,20 36,41 72,20"/>
+            </g>
+            <text x="400" y="328" text-anchor="middle" fill="#44403c" font-family="system-ui, sans-serif" font-size="24" font-weight="700">${safeLabel}</text>
+            <text x="400" y="360" text-anchor="middle" fill="#78716c" font-family="system-ui, sans-serif" font-size="14">Foto folgt bald in images/</text>
+          </svg>`
+        ).replace(/'/g, '%27');
+      };
+
+      const equipIcon = (tag = '', title = '') => {
+        const key = `${tag} ${title}`.toLowerCase();
+        if (/druck|fertigung|filament/.test(key)) {
+          return {
+            wrap: 'bg-amber-100 text-amber-800',
+            svg: '<svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 6.5v11L12 22l8-4.5v-11L12 2z"></path><path d="M12 22V11.5"></path><path d="M20 6.5l-8 5-8-5"></path></svg>'
+          };
+        }
+        if (/löt|repair|repar|mess|werkzeug/.test(key)) {
+          return {
+            wrap: 'bg-orange-100 text-orange-800',
+            svg: '<svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>'
+          };
+        }
+        if (/cad|laptop|konstruktion|pc|rechner/.test(key)) {
+          return {
+            wrap: 'bg-sky-100 text-sky-800',
+            svg: '<svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M2 20h20"></path></svg>'
+          };
+        }
+        return {
+          wrap: 'bg-emerald-100 text-emerald-800',
+          svg: '<svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18"></path><path d="M5 10v10"></path><path d="M19 10v10"></path><path d="M3 6h18v4H3z"></path></svg>'
+        };
+      };
+
+      const normalizeData = (raw) => {
+        const src = raw && typeof raw === 'object' ? raw : {};
+        return {
+          meta: { ...EMPTY_DATA.meta, ...(src.meta || {}) },
+          milestones: Array.isArray(src.milestones) ? src.milestones : [],
+          equipment: Array.isArray(src.equipment) ? src.equipment : [],
+          roadmap: Array.isArray(src.roadmap) ? src.roadmap : [],
+          projects: Array.isArray(src.projects) ? src.projects : [],
+          wallOfFame: Array.isArray(src.wallOfFame) ? src.wallOfFame : []
+        };
+      };
+
+      let data = normalizeData(EMPTY_DATA);
+      let liveData = null;
+      let liveRaw = '';
+      let activeProjectFilter = 'all';
+      let activeAdminTab = 'meta';
+      let editingEquipmentIndex = null;
+
+      const readDraft = () => {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch (_) {
+          return null;
+        }
+      };
+
+      const saveDraft = () => {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            baseRaw: liveRaw,
+            savedAt: todayDE(),
+            data
+          }));
+          showBanner('draft-active');
+        } catch (_) {}
+      };
+
+      const clearDraft = () => {
+        try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      };
+
+      const showToast = (msg) => {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.remove('opacity-0');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => el.classList.add('opacity-0'), 2500);
+      };
+
+      const triggerJsonPicker = () => {
+        document.getElementById('json-file-input').click();
+      };
+
+      const showBanner = (mode) => {
+        const bar = document.getElementById('status-banner');
+        const inner = document.getElementById('status-banner-inner');
+        if (!mode) {
+          bar.classList.add('hidden');
+          inner.innerHTML = '';
+          return;
+        }
+        bar.classList.remove('hidden');
+
+        if (mode === 'file-fallback') {
+          inner.innerHTML = `
+            <span><strong>Lokale Vorschau:</strong> Dein Browser blockiert beim Doppelklick das Nachladen von <code class="font-mono font-bold">site-data.json</code> (auf GitHub/Netlify lädt sie automatisch).</span>
+            <button type="button" id="banner-load-file" class="rounded-full bg-amber-400 px-3.5 py-1 font-bold text-stone-950 hover:bg-amber-300">site-data.json auswählen</button>
+          `;
+          inner.querySelector('#banner-load-file').addEventListener('click', triggerJsonPicker);
+        } else if (mode === 'draft-active') {
+          inner.innerHTML = `
+            <span><strong>Lokaler Pflege-Entwurf aktiv:</strong> Nur du siehst diese Änderungen – andere Besucher erst nach Upload der <code class="font-mono font-bold">site-data.json</code>.</span>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" id="banner-export" class="rounded-full bg-emerald-700 px-3.5 py-1 font-bold text-white hover:bg-emerald-800">Exportieren</button>
+              <button type="button" id="banner-discard" class="rounded-full border border-amber-500/60 bg-white/70 px-3.5 py-1 font-semibold text-amber-950 hover:bg-white">Verwerfen</button>
+            </div>
+          `;
+          inner.querySelector('#banner-export').addEventListener('click', () => {
+            activeAdminTab = 'export';
+            editingEquipmentIndex = null;
+            openAdmin();
+          });
+          inner.querySelector('#banner-discard').addEventListener('click', () => {
+            clearDraft();
+            editingEquipmentIndex = null;
+            if (liveData) {
+              data = normalizeData(liveData);
+              showBanner(null);
+            } else {
+              data = normalizeData(EMPTY_DATA);
+              showBanner('file-fallback');
+            }
+            renderAll();
+            showToast('Lokalen Entwurf verworfen.');
+          });
+        } else if (mode === 'stale-draft') {
+          inner.innerHTML = `
+            <span>Es liegt eine neuere <code class="font-mono font-bold">site-data.json</code> online – du siehst den aktuellen Live-Stand.</span>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" id="banner-open-old" class="rounded-full border border-amber-500/60 bg-white/70 px-3.5 py-1 font-semibold text-amber-950 hover:bg-white">Alten Entwurf öffnen</button>
+              <button type="button" id="banner-clear-old" class="rounded-full bg-stone-800 px-3.5 py-1 font-semibold text-white hover:bg-stone-700">Verwerfen</button>
+            </div>
+          `;
+          inner.querySelector('#banner-open-old').addEventListener('click', () => {
+            const draft = readDraft();
+            if (draft?.data) {
+              data = normalizeData(draft.data);
+              renderAll();
+              showBanner('draft-active');
+            }
+          });
+          inner.querySelector('#banner-clear-old').addEventListener('click', () => {
+            clearDraft();
+            showBanner(null);
+            showToast('Alten Entwurf entfernt.');
+          });
+        } else if (mode === 'fetch-error') {
+          inner.innerHTML = `
+            <span><strong>Fehler beim Laden:</strong> <code class="font-mono font-bold">site-data.json</code> konnte nicht gefunden oder gelesen werden (liegt sie neben <code class="font-mono font-bold">index.html</code>?).</span>
+            <button type="button" id="banner-load-file" class="rounded-full bg-amber-400 px-3.5 py-1 font-bold text-stone-950 hover:bg-amber-300">Datei manuell wählen</button>
+          `;
+          inner.querySelector('#banner-load-file').addEventListener('click', triggerJsonPicker);
+        }
+      };
+
+      const statusStyles = {
+        vorhanden: { label: 'Vorhanden', cls: 'bg-emerald-100 text-emerald-900 border-emerald-200' },
+        finanziert: { label: 'Läuft / Startet', cls: 'bg-amber-100 text-amber-900 border-amber-300' },
+        geplant: { label: 'Offen / Ziel', cls: 'bg-stone-100 text-stone-700 border-stone-200' },
+        done: { label: 'Erledigt', cls: 'bg-emerald-100 text-emerald-900 border-emerald-200' },
+        active: { label: 'Läuft gerade', cls: 'bg-amber-100 text-amber-900 border-amber-300' },
+        planned: { label: 'Geplant', cls: 'bg-stone-100 text-stone-700 border-stone-200' }
+      };
+
+      const brickThemes = {
+        gold:    'bg-gradient-to-br from-amber-100 via-yellow-50 to-amber-50 border-amber-300 text-stone-900',
+        amber:   'bg-gradient-to-br from-orange-100 via-orange-50 to-white border-orange-300 text-stone-900',
+        emerald: 'bg-gradient-to-br from-emerald-100 via-emerald-50 to-white border-emerald-300 text-stone-900',
+        cyan:    'bg-gradient-to-br from-sky-100 via-sky-50 to-white border-sky-300 text-stone-900',
+        violet:  'bg-gradient-to-br from-violet-100 via-violet-50 to-white border-violet-300 text-stone-900',
+        rose:    'bg-gradient-to-br from-rose-100 via-rose-50 to-white border-rose-300 text-stone-900',
+        slate:   'bg-gradient-to-br from-stone-100 via-white to-stone-50 border-stone-300 text-stone-900'
+      };
+
+      const tierLabels = {
+        platin: 'Werkbank-Partner',
+        amber: 'Technik-Pate',
+        mint: 'Ziegel-Pate',
+        slate: 'Supporter'
+      };
+
+      const catLabels = {
+        all: 'Alle',
+        '3d': '3D-Druck',
+        repair: 'Reparatur',
+        school: 'Schulalltag',
+        video: 'Videos'
+      };
+
+      function bindImageFallbacks(container) {
+        container.querySelectorAll('img[data-fallback-label]').forEach((img) => {
+          img.addEventListener('error', function onImgError() {
+            img.removeEventListener('error', onImgError);
+            img.src = placeholderSvg(img.dataset.fallbackLabel || 'Bild folgt');
+          });
+        });
+      }
+
+      function renderAll() {
+        const m = data.meta || {};
+        if (m.brand) document.title = `${m.brand} | 3D-Druck AG Geislingen`;
+        document.getElementById('nav-brand').textContent = m.brand || 'Soziale MINT-Werkstatt';
+        document.getElementById('nav-sub').textContent = m.subbrand || '';
+        document.getElementById('hero-badge').textContent = m.badge || m.subbrand || '';
+        document.getElementById('hero-headline').textContent = m.heroHeadline || '';
+        document.getElementById('hero-text').textContent = m.heroText || '';
+        document.getElementById('status-date').textContent = `Stand: ${m.statusDate || '-'}`;
+        document.getElementById('fund-association').textContent = m.association || '';
+
+        const gfUrl = safeUrl(m.gofundmeUrl) || '#';
+        ['nav-cta', 'hero-cta', 'card-cta', 'join-gofundme'].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.href = gfUrl;
+        });
+
+        const mailEl = document.getElementById('join-mail');
+        if (mailEl && m.contactEmail) {
+          mailEl.href = `mailto:${encodeURIComponent(m.contactEmail.trim()).replace('%40', '@')}?subject=${encodeURIComponent('Anfrage Soziale MINT-Werkstatt')}`;
+        }
+
+        const raised = Math.max(0, Number(m.raised) || 0);
+        const goal = Math.max(1, Number(m.goal) || 1);
+        const pct = Math.min(100, (raised / goal) * 100);
+        const remaining = Math.max(0, goal - raised);
+
+        document.getElementById('fund-raised').textContent = euro(raised);
+        document.getElementById('fund-goal').textContent = euro(goal);
+        document.getElementById('fund-pct').textContent = pct.toFixed(1).replace('.', ',') + ' %';
+        document.getElementById('fund-donors').textContent = `${Number(m.donors) || 0} Unterstützer:innen`;
+        document.getElementById('fund-bar').style.width = `${Math.max(pct, raised > 0 ? 3 : 0)}%`;
+        document.getElementById('fund-remaining').textContent = remaining > 0
+          ? `Noch ${euro(remaining)} bis zum Vollausbau.`
+          : 'Ziel erreicht – jeder weitere Euro geht in Material & Workshops!';
+
+        document.getElementById('hero-stats').innerHTML = (m.stats || []).map((s) => `
+          <div class="rounded-2xl border border-stone-200/90 bg-white/90 p-3.5 shadow-sm">
+            <div class="tabular text-lg font-extrabold text-stone-900">${esc(s.value)}</div>
+            <div class="mt-0.5 text-[11px] font-medium leading-snug text-stone-500">${esc(s.label)}</div>
+          </div>
+        `).join('');
+
+        document.getElementById('fund-milestones').innerHTML = (data.milestones || []).map((ms) => {
+          const hit = raised >= Number(ms.amount);
+          return `
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <div class="flex items-center gap-2.5">
+                <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${hit ? 'bg-emerald-500 text-white shadow-sm' : 'border-2 border-stone-300 bg-stone-50 text-transparent'} text-[11px] font-bold">✓</span>
+                <span class="${hit ? 'font-bold text-stone-900' : 'text-stone-500'}">${esc(ms.label)}</span>
+              </div>
+              <span class="tabular ${hit ? 'font-bold text-emerald-700' : 'font-medium text-stone-400'}">${euro(ms.amount)}</span>
+            </div>
+          `;
+        }).join('');
+
+        document.getElementById('equipment-grid').innerHTML = (data.equipment || []).map((item) => {
+          const st = statusStyles[item.status] || statusStyles.geplant;
+          const ic = equipIcon(item.tag, item.title);
+          return `
+            <div class="rounded-3xl border border-stone-200/90 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+              <div class="flex items-start justify-between gap-2">
+                <span class="flex h-10 w-10 items-center justify-center rounded-2xl ${ic.wrap}">${ic.svg}</span>
+                <span class="rounded-full border px-2.5 py-0.5 text-[11px] font-bold ${st.cls}">${esc(st.label)}</span>
+              </div>
+              <div class="mt-3 text-[11px] font-bold uppercase tracking-wider text-stone-400">${esc(item.tag)}</div>
+              <h3 class="mt-0.5 text-base font-extrabold text-stone-900">${esc(item.title)}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-stone-600">${esc(item.desc)}</p>
+            </div>
+          `;
+        }).join('');
+
+        document.getElementById('roadmap-list').innerHTML = (data.roadmap || []).map((r) => {
+          const st = statusStyles[r.status] || statusStyles.planned;
+          const cardCls = r.status === 'active'
+            ? 'border-2 border-amber-300 bg-amber-50/70 shadow-md shadow-amber-200/40'
+            : 'border border-stone-200/90 bg-white shadow-sm';
+          return `
+            <article class="flex flex-col rounded-3xl ${cardCls} p-6">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-stone-500">${esc(r.phase)} • ${esc(r.date)}</span>
+                <span class="rounded-full border px-2.5 py-0.5 text-[11px] font-bold ${st.cls}">${esc(st.label)}</span>
+              </div>
+              <h3 class="mt-3 text-lg font-extrabold text-stone-900">${esc(r.title)}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-stone-600">${esc(r.desc)}</p>
+            </article>
+          `;
+        }).join('');
+
+        renderProjectFilters();
+        renderProjects();
+        renderWall();
+      }
+
+      function renderProjectFilters() {
+        const el = document.getElementById('project-filters');
+        el.innerHTML = Object.entries(catLabels).map(([key, label]) => `
+          <button type="button" data-pfilter="${key}"
+                  class="rounded-full border px-4 py-1.5 text-xs font-bold transition ${
+                    activeProjectFilter === key
+                      ? 'border-stone-900 bg-stone-900 text-white shadow-sm'
+                      : 'border-stone-200 bg-white text-stone-600 hover:border-amber-300 hover:bg-amber-50 hover:text-stone-900'
+                  }">${esc(label)}</button>
+        `).join('');
+        el.querySelectorAll('[data-pfilter]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeProjectFilter = btn.dataset.pfilter;
+            renderProjectFilters();
+            renderProjects();
+          });
+        });
+      }
+
+      function renderProjects() {
+        const list = (data.projects || []).filter((p) => activeProjectFilter === 'all' || p.category === activeProjectFilter);
+        const grid = document.getElementById('projects-grid');
+
+        if (!list.length) {
+          grid.innerHTML = `<div class="col-span-full rounded-3xl border-2 border-dashed border-stone-300 bg-white/60 p-10 text-center text-sm font-medium text-stone-500">In dieser Kategorie sind noch keine Einträge hinterlegt.</div>`;
+          return;
+        }
+
+        grid.innerHTML = list.map((p) => {
+          const isVideo = p.mediaType === 'video' || p.category === 'video';
+          const fallbackLabel = isVideo ? 'Video-Platzhalter' : (p.title || 'Bild folgt');
+          const imgSrc = p.mediaType === 'image' && safeUrl(p.mediaUrl)
+            ? safeUrl(p.mediaUrl)
+            : placeholderSvg(fallbackLabel);
+
+          return `
+            <button type="button" data-project-id="${esc(p.id)}"
+                    class="group flex flex-col overflow-hidden rounded-3xl border border-stone-200/90 bg-white text-left shadow-sm transition hover:-translate-y-1 hover:border-amber-300 hover:shadow-xl hover:shadow-stone-900/5">
+              <div class="relative aspect-[16/10] w-full overflow-hidden bg-stone-100">
+                <img src="${esc(imgSrc)}" alt="${esc(p.title)}" loading="lazy"
+                     data-fallback-label="${esc(fallbackLabel)}"
+                     class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+                <span class="absolute left-3.5 top-3.5 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold text-stone-800 shadow-sm backdrop-blur">
+                  ${esc(catLabels[p.category] || p.category)}
+                </span>
+                ${isVideo ? `
+                  <span class="absolute inset-0 flex items-center justify-center bg-stone-900/15">
+                    <span class="flex h-14 w-14 items-center justify-center rounded-full bg-amber-400 text-lg text-stone-950 shadow-lg transition group-hover:scale-110">▶</span>
+                  </span>
+                ` : ''}
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex items-center justify-between gap-2 text-[11px] font-semibold text-stone-400">
+                  <span>${esc(p.date || '')}</span>
+                  <span>${esc(isVideo ? 'Video / Clip' : 'Foto-Doku')}</span>
+                </div>
+                <h3 class="mt-1.5 text-lg font-extrabold text-stone-900 transition group-hover:text-orange-700">${esc(p.title)}</h3>
+                <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-stone-600">${esc(p.summary)}</p>
+                <div class="mt-auto pt-4 text-[11px] font-bold text-emerald-700">${esc(p.specs || '')}</div>
+              </div>
+            </button>
+          `;
+        }).join('');
+
+        bindImageFallbacks(grid);
+        grid.querySelectorAll('[data-project-id]').forEach((btn) => {
+          btn.addEventListener('click', () => openProjectModal(btn.dataset.projectId));
+        });
+      }
+
+      function openProjectModal(id) {
+        const p = (data.projects || []).find((x) => x.id === id);
+        if (!p) return;
+
+        let mediaHtml = '';
+        const yt = toYoutubeNoCookie(p.mediaUrl);
+        if (p.mediaType === 'video' && yt) {
+          mediaHtml = `<div class="aspect-video w-full bg-stone-900"><iframe src="${esc(yt)}" class="h-full w-full" title="${esc(p.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`;
+        } else if (p.mediaType === 'video' && safeUrl(p.mediaUrl)) {
+          mediaHtml = `<video controls playsinline preload="metadata" class="aspect-video w-full bg-stone-900"><source src="${esc(safeUrl(p.mediaUrl))}" />Dein Browser unterstützt das Video-Element nicht.</video>`;
+        } else if (p.mediaType === 'video') {
+          mediaHtml = `<div class="flex aspect-video w-full flex-col items-center justify-center bg-[#f3ede2] p-6 text-center"><div class="flex h-14 w-14 items-center justify-center rounded-full bg-amber-400 text-2xl text-stone-950 shadow-sm">▶</div><p class="mt-3 text-sm font-bold text-stone-800">Noch kein Video hinterlegt.</p><p class="mt-1 text-xs text-stone-500">In site-data.json einfach einen YouTube-Link oder videos/dein-clip.mp4 eintragen.</p></div>`;
+        } else {
+          const fallbackLabel = p.title || 'Bild folgt';
+          const src = safeUrl(p.mediaUrl) || placeholderSvg(fallbackLabel);
+          mediaHtml = `<img src="${esc(src)}" alt="${esc(p.title)}" data-fallback-label="${esc(fallbackLabel)}" class="max-h-[60vh] w-full bg-stone-100 object-contain" />`;
+        }
+
+        const body = document.getElementById('project-dialog-body');
+        body.innerHTML = `
+          <div class="relative">
+            ${mediaHtml}
+            <button type="button" data-close-dialog aria-label="Schließen"
+                    class="absolute right-3.5 top-3.5 flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-stone-800 shadow-md transition hover:bg-amber-400">✕</button>
+          </div>
+          <div class="p-6 sm:p-7">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-orange-700">
+              <span>${esc(catLabels[p.category] || p.category)} • ${esc(p.date || '')}</span>
+              <span class="font-medium text-stone-500">${esc(p.credit || '')}</span>
+            </div>
+            <h3 class="mt-2 text-2xl font-extrabold text-stone-900">${esc(p.title)}</h3>
+            <p class="mt-3 leading-relaxed text-stone-600">${esc(p.summary)}</p>
+            ${p.specs ? `<div class="mt-4 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs font-bold text-emerald-900">${esc(p.specs)}</div>` : ''}
+          </div>
+        `;
+        bindImageFallbacks(body);
+        body.querySelector('[data-close-dialog]').addEventListener('click', () => {
+          document.getElementById('project-dialog').close();
+        });
+        document.getElementById('project-dialog').showModal();
+      }
+
+      function renderWall() {
+        const q = (document.getElementById('wall-search').value || '').trim().toLowerCase();
+        const tier = document.getElementById('wall-tier-filter').value;
+        const list = (data.wallOfFame || []).filter((w) => {
+          const matchTier = tier === 'all' || w.tier === tier;
+          const matchQ = !q || `${w.name} ${w.message} ${w.badge}`.toLowerCase().includes(q);
+          return matchTier && matchQ;
+        });
+
+        const grid = document.getElementById('wall-grid');
+        const bricksHtml = list.map((w) => {
+          const theme = brickThemes[w.color] || brickThemes.slate;
+          const studsCount = w.tier === 'platin' ? 4 : (w.tier === 'amber' ? 3 : 2);
+          const studs = '<span class="brick-stud"></span>'.repeat(studsCount);
+          return `
+            <div class="brick-card border p-5 ${theme}">
+              <div class="flex items-start justify-between gap-3">
+                <div class="brick-studs" aria-hidden="true">${studs}</div>
+                <span class="rounded-full bg-white/80 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-stone-700 shadow-sm">${esc(w.badge || tierLabels[w.tier] || 'Supporter')}</span>
+              </div>
+              <div class="text-lg font-extrabold tracking-tight text-stone-900">${esc(w.name)}</div>
+              ${w.message ? `<p class="mt-2 text-sm leading-relaxed text-stone-700">„${esc(w.message)}“</p>` : ''}
+              <div class="mt-4 flex items-center justify-between text-[11px] font-semibold text-stone-500">
+                <span>${esc(tierLabels[w.tier] || 'Supporter')}</span>
+                <span>${esc(w.date || '')}</span>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        const ctaBrick = `
+          <a href="${esc(safeUrl(data.meta?.gofundmeUrl) || '#')}" target="_blank" rel="noopener noreferrer"
+             class="brick-card flex flex-col justify-between border-2 border-dashed border-amber-400/90 bg-white/75 p-5 text-stone-700 hover:border-amber-500 hover:bg-amber-50">
+            <div class="brick-studs opacity-60" aria-hidden="true">
+              <span class="brick-stud"></span><span class="brick-stud"></span>
+            </div>
+            <div>
+              <div class="text-lg font-extrabold text-stone-900">Hier fehlt dein Name</div>
+              <p class="mt-1.5 text-sm text-stone-600">Werde Teil unserer echten 3D-Ziegel-Wand in der Werkstatt.</p>
+            </div>
+            <div class="mt-4 text-xs font-extrabold text-orange-700">→ Jetzt Ziegel sichern</div>
+          </a>
+        `;
+
+        grid.innerHTML = bricksHtml + ctaBrick;
+      }
+
+      // ============================================================
+      // PFLEGE-MODUS (Entwurf lokal bearbeiten + site-data.json Export)
+      // ============================================================
+      function renderAdminTab() {
+        document.querySelectorAll('.admin-tab').forEach((btn) => {
+          const active = btn.dataset.adminTab === activeAdminTab;
+          btn.className = `admin-tab rounded-full px-3.5 py-1.5 transition ${
+            active
+              ? 'bg-amber-400 text-stone-950 shadow-sm'
+              : (btn.dataset.adminTab === 'export' ? 'text-emerald-800 hover:bg-white' : 'text-stone-600 hover:bg-white')
+          }`;
+        });
+
+        const box = document.getElementById('admin-content');
+        const inputCls = 'w-full rounded-xl border border-stone-300 bg-white px-3 py-2 text-stone-900 focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-200';
+
+        if (activeAdminTab === 'meta') {
+          const m = data.meta;
+          box.innerHTML = `
+            <form id="admin-meta-form" class="grid gap-4 sm:grid-cols-2">
+              <label class="block"><span class="text-xs font-semibold text-stone-600">Gesammelt (€)</span>
+                <input name="raised" type="number" value="${esc(m.raised)}" class="mt-1 ${inputCls}" /></label>
+              <label class="block"><span class="text-xs font-semibold text-stone-600">Spendenziel (€)</span>
+                <input name="goal" type="number" value="${esc(m.goal)}" class="mt-1 ${inputCls}" /></label>
+              <label class="block"><span class="text-xs font-semibold text-stone-600">Anzahl Unterstützer:innen</span>
+                <input name="donors" type="number" value="${esc(m.donors)}" class="mt-1 ${inputCls}" /></label>
+              <label class="block"><span class="text-xs font-semibold text-stone-600">Stand-Datum</span>
+                <div class="mt-1 flex gap-2">
+                  <input id="admin-status-date" name="statusDate" type="text" value="${esc(m.statusDate)}" class="${inputCls}" />
+                  <button type="button" id="admin-today-btn" class="shrink-0 rounded-xl border border-stone-300 bg-white px-3 text-xs font-bold text-orange-700 hover:bg-amber-50">Heute</button>
+                </div>
+              </label>
+              <label class="block sm:col-span-2"><span class="text-xs font-semibold text-stone-600">GoFundMe-Link</span>
+                <input name="gofundmeUrl" type="url" value="${esc(m.gofundmeUrl)}" class="mt-1 ${inputCls}" /></label>
+              <label class="block sm:col-span-2"><span class="text-xs font-semibold text-stone-600">Kontakt-E-Mail (Sachspenden)</span>
+                <input name="contactEmail" type="email" value="${esc(m.contactEmail)}" class="mt-1 ${inputCls}" /></label>
+              <p class="text-xs text-stone-500 sm:col-span-2">Überschriften, die 4 Info-Kacheln und Spenden-Meilensteine findest du direkt im Tab <strong>Texte &amp; Meilensteine</strong>.</p>
+              <div class="flex justify-end sm:col-span-2">
+                <button type="submit" class="rounded-full bg-emerald-700 px-5 py-2.5 font-bold text-white shadow-sm hover:bg-emerald-800">Sofort übernehmen</button>
+              </div>
+            </form>
+          `;
+          box.querySelector('#admin-today-btn').addEventListener('click', () => {
+            box.querySelector('#admin-status-date').value = todayDE();
+          });
+          box.querySelector('#admin-meta-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            data.meta.raised = Number(fd.get('raised')) || 0;
+            data.meta.goal = Math.max(1, Number(fd.get('goal')) || 5000);
+            data.meta.donors = Number(fd.get('donors')) || 0;
+            data.meta.statusDate = String(fd.get('statusDate') || '').trim();
+            data.meta.gofundmeUrl = String(fd.get('gofundmeUrl') || '').trim();
+            data.meta.contactEmail = String(fd.get('contactEmail') || '').trim();
+            saveDraft();
+            renderAll();
+            showToast('Entwurf aktualisiert – noch unter „Export“ sichern!');
+          });
+        }
+
+        else if (activeAdminTab === 'texts') {
+          const m = data.meta;
+          box.innerHTML = `
+            <form id="admin-texts-form" class="grid gap-3 rounded-2xl border border-stone-200 bg-white p-4 sm:grid-cols-2">
+              <div class="font-bold text-stone-900 sm:col-span-2">Titel, Hero-Texte &amp; Trägerverein</div>
+              <label class="block"><span class="text-xs font-semibold text-stone-600">Seiten-Titel (oben links)</span>
+                <input name="brand" type="text" value="${esc(m.brand)}" class="mt-1 ${inputCls}" /></label>
+              <label class="block"><span class="text-xs font-semibold text-stone-600">Untertitel (oben links)</span>
+                <input name="subbrand" type="text" value="${esc(m.subbrand)}" class="mt-1 ${inputCls}" /></label>
+              <label class="block sm:col-span-2"><span class="text-xs font-semibold text-stone-600">Badge über der Überschrift</span>
+                <input name="badge" type="text" value="${esc(m.badge)}" class="mt-1 ${inputCls}" /></label>
+              <label class="block sm:col-span-2"><span class="text-xs font-semibold text-stone-600">Große Hero-Überschrift</span>
+                <input name="heroHeadline" type="text" value="${esc(m.heroHeadline)}" class="mt-1 ${inputCls}" /></label>
+              <label class="block sm:col-span-2"><span class="text-xs font-semibold text-stone-600">Einleitungstext</span>
+                <textarea name="heroText" rows="3" class="mt-1 ${inputCls}">${esc(m.heroText)}</textarea></label>
+              <label class="block sm:col-span-2"><span class="text-xs font-semibold text-stone-600">Trägerverein (in der Spendenbox)</span>
+                <input name="association" type="text" value="${esc(m.association)}" class="mt-1 ${inputCls}" /></label>
+              <div class="flex justify-end sm:col-span-2">
+                <button type="submit" class="rounded-full bg-emerald-700 px-5 py-2 text-xs font-bold text-white shadow-sm hover:bg-emerald-800">Texte übernehmen</button>
+              </div>
+            </form>
+
+            <div class="mt-5 rounded-2xl border border-stone-200 bg-white p-4">
+              <div class="font-bold text-stone-900">Info-Kacheln unter den Buttons</div>
+              <p class="mt-0.5 text-xs text-stone-500">Die 4 kleinen Zahlen-Kacheln im oberen Bereich.</p>
+              <div id="admin-stats-list" class="mt-3 space-y-2"></div>
+              <form id="admin-stat-add" class="mt-3 grid gap-2 border-t border-stone-100 pt-3 sm:grid-cols-12">
+                <input name="value" placeholder="Wert (z. B. 2 Schulen)" required class="${inputCls} text-xs sm:col-span-4" />
+                <input name="label" placeholder="Text darunter (z. B. Gemeinsames Projekt)" required class="${inputCls} text-xs sm:col-span-5" />
+                <button type="submit" class="rounded-full bg-emerald-700 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-800 sm:col-span-3">+ Kachel</button>
+              </form>
+            </div>
+
+            <div class="mt-5 rounded-2xl border border-stone-200 bg-white p-4">
+              <div class="font-bold text-stone-900">Spenden-Meilensteine</div>
+              <p class="mt-0.5 text-xs text-stone-500">Werden nach Betrag sortiert und automatisch grün, sobald der Spendenstand den Wert erreicht.</p>
+              <div id="admin-ms-list" class="mt-3 space-y-2"></div>
+              <form id="admin-ms-add" class="mt-3 grid gap-2 border-t border-stone-100 pt-3 sm:grid-cols-12">
+                <input name="label" placeholder="Meilenstein (z. B. Werkbänke)" required class="${inputCls} text-xs sm:col-span-6" />
+                <input name="amount" type="number" min="0" step="1" placeholder="Betrag (€)" required class="${inputCls} text-xs sm:col-span-3" />
+                <button type="submit" class="rounded-full bg-emerald-700 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-800 sm:col-span-3">+ Ziel</button>
+              </form>
+            </div>
+          `;
+
+          box.querySelector('#admin-texts-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            data.meta.brand = String(fd.get('brand') || '').trim();
+            data.meta.subbrand = String(fd.get('subbrand') || '').trim();
+            data.meta.badge = String(fd.get('badge') || '').trim();
+            data.meta.heroHeadline = String(fd.get('heroHeadline') || '').trim();
+            data.meta.heroText = String(fd.get('heroText') || '').trim();
+            data.meta.association = String(fd.get('association') || '').trim();
+            saveDraft();
+            renderAll();
+            showToast('Texte übernommen – noch unter „Export“ sichern!');
+          });
+
+          const renderStatsEditor = () => {
+            const listEl = box.querySelector('#admin-stats-list');
+            const stats = Array.isArray(data.meta.stats) ? data.meta.stats : [];
+            if (!stats.length) {
+              listEl.innerHTML = `<div class="rounded-xl border border-dashed border-stone-300 px-3 py-2 text-xs text-stone-500">Noch keine Info-Kacheln eingetragen.</div>`;
+              return;
+            }
+            listEl.innerHTML = stats.map((s, i) => `
+              <div class="grid items-center gap-2 rounded-xl border border-stone-200 bg-stone-50/70 p-2 sm:grid-cols-12">
+                <input type="text" value="${esc(s.value)}" data-stat-val="${i}" aria-label="Kachel-Wert" class="${inputCls} py-1.5 text-xs sm:col-span-4" />
+                <input type="text" value="${esc(s.label)}" data-stat-lbl="${i}" aria-label="Kachel-Text" class="${inputCls} py-1.5 text-xs sm:col-span-5" />
+                <div class="flex justify-end gap-1 sm:col-span-3">
+                  <button type="button" data-stat-save="${i}" title="Speichern" class="rounded-full border border-emerald-300 bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-800 hover:bg-emerald-100">OK</button>
+                  <button type="button" data-stat-del="${i}" title="Löschen" class="rounded-full border border-rose-200 bg-rose-50 px-2.5 py-1 text-[11px] font-bold text-rose-700 hover:bg-rose-100">✕</button>
+                </div>
+              </div>
+            `).join('');
+            listEl.querySelectorAll('[data-stat-save]').forEach((b) => b.addEventListener('click', () => {
+              const idx = Number(b.dataset.statSave);
+              const val = listEl.querySelector(`[data-stat-val="${idx}"]`).value.trim();
+              const lbl = listEl.querySelector(`[data-stat-lbl="${idx}"]`).value.trim();
+              if (!val && !lbl) return;
+              data.meta.stats[idx] = { value: val, label: lbl };
+              saveDraft(); renderAll();
+              showToast('Kachel gespeichert.');
+            }));
+            listEl.querySelectorAll('[data-stat-del]').forEach((b) => b.addEventListener('click', () => {
+              data.meta.stats.splice(Number(b.dataset.statDel), 1);
+              saveDraft(); renderAll(); renderStatsEditor();
+            }));
+          };
+
+          const renderMilestonesEditor = () => {
+            const listEl = box.querySelector('#admin-ms-list');
+            const raised = Math.max(0, Number(data.meta.raised) || 0);
+            if (!data.milestones.length) {
+              listEl.innerHTML = `<div class="rounded-xl border border-dashed border-stone-300 px-3 py-2 text-xs text-stone-500">Noch keine Meilensteine hinterlegt.</div>`;
+              return;
+            }
+            listEl.innerHTML = data.milestones.map((ms, i) => {
+              const hit = raised >= Number(ms.amount);
+              return `
+                <div class="grid items-center gap-2 rounded-xl border border-stone-200 bg-stone-50/70 p-2 sm:grid-cols-12">
+                  <div class="flex items-center gap-1.5 sm:col-span-6">
+                    <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold ${hit ? 'bg-emerald-500 text-white' : 'bg-stone-200 text-stone-500'}" title="${hit ? 'Bereits erreicht' : 'Noch offen'}">✓</span>
+                    <input type="text" value="${esc(ms.label)}" data-ms-lbl="${i}" aria-label="Meilenstein-Bezeichnung" class="${inputCls} py-1.5 text-xs" />
+                  </div>
+                  <input type="number" min="0" step="1" value="${esc(ms.amount)}" data-ms-amt="${i}" aria-label="Betrag in Euro" class="${inputCls} py-1.5 text-xs sm:col-span-3" />
+                  <div class="flex justify-end gap-1 sm:col-span-3">
+                    <button type="button" data-ms-save="${i}" title="Speichern" class="rounded-full border border-emerald-300 bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-800 hover:bg-emerald-100">OK</button>
+                    <button type="button" data-ms-del="${i}" title="Löschen" class="rounded-full border border-rose-200 bg-rose-50 px-2.5 py-1 text-[11px] font-bold text-rose-700 hover:bg-rose-100">✕</button>
+                  </div>
+                </div>
+              `;
+            }).join('');
+            listEl.querySelectorAll('[data-ms-save]').forEach((b) => b.addEventListener('click', () => {
+              const idx = Number(b.dataset.msSave);
+              const lbl = listEl.querySelector(`[data-ms-lbl="${idx}"]`).value.trim();
+              const amt = Math.max(0, Number(listEl.querySelector(`[data-ms-amt="${idx}"]`).value) || 0);
+              if (!lbl) return;
+              data.milestones[idx] = { label: lbl, amount: amt };
+              data.milestones.sort((a, z) => (Number(a.amount) || 0) - (Number(z.amount) || 0));
+              saveDraft(); renderAll(); renderMilestonesEditor();
+              showToast('Meilenstein gespeichert.');
+            }));
+            listEl.querySelectorAll('[data-ms-del]').forEach((b) => b.addEventListener('click', () => {
+              data.milestones.splice(Number(b.dataset.msDel), 1);
+              saveDraft(); renderAll(); renderMilestonesEditor();
+            }));
+          };
+
+          renderStatsEditor();
+          renderMilestonesEditor();
+
+          box.querySelector('#admin-stat-add').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            if (!Array.isArray(data.meta.stats)) data.meta.stats = [];
+            data.meta.stats.push({
+              value: String(fd.get('value') || '').trim(),
+              label: String(fd.get('label') || '').trim()
+            });
+            e.target.reset();
+            saveDraft(); renderAll(); renderStatsEditor();
+            showToast('Info-Kachel hinzugefügt.');
+          });
+
+          box.querySelector('#admin-ms-add').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            data.milestones.push({
+              label: String(fd.get('label') || '').trim(),
+              amount: Math.max(0, Number(fd.get('amount')) || 0)
+            });
+            data.milestones.sort((a, z) => (Number(a.amount) || 0) - (Number(z.amount) || 0));
+            e.target.reset();
+            saveDraft(); renderAll(); renderMilestonesEditor();
+            showToast('Meilenstein hinzugefügt.');
+          });
+        }
+
+        else if (activeAdminTab === 'equipment') {
+          const isEdit = editingEquipmentIndex !== null && data.equipment[editingEquipmentIndex];
+          const eq = isEdit ? data.equipment[editingEquipmentIndex] : { tag: '', title: '', desc: '', status: 'geplant' };
+          box.innerHTML = `
+            <div class="mb-5 space-y-2">
+              ${data.equipment.length ? data.equipment.map((item, i) => {
+                const st = statusStyles[item.status] || statusStyles.geplant;
+                const activeRow = isEdit && editingEquipmentIndex === i;
+                return `
+                  <div class="flex flex-wrap items-center justify-between gap-2 rounded-2xl border ${activeRow ? 'border-amber-400 bg-amber-50/70' : 'border-stone-200 bg-white'} px-4 py-3">
+                    <div class="min-w-0 flex-1">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="truncate font-bold text-stone-900">${esc(item.title)}</span>
+                        <span class="rounded-full border px-2 py-0.5 text-[10px] font-bold ${st.cls}">${esc(st.label)}</span>
+                      </div>
+                      <div class="truncate text-xs text-stone-500">${esc(item.tag)} • ${esc(item.desc)}</div>
+                    </div>
+                    <div class="flex shrink-0 flex-wrap gap-1">
+                      <button type="button" data-eq-up="${i}" title="Nach oben" ${i === 0 ? 'disabled' : ''} class="rounded-full border border-stone-200 bg-stone-50 px-2.5 py-1 text-xs font-bold text-stone-700 hover:bg-stone-100 disabled:opacity-35">↑</button>
+                      <button type="button" data-eq-down="${i}" title="Nach unten" ${i === data.equipment.length - 1 ? 'disabled' : ''} class="rounded-full border border-stone-200 bg-stone-50 px-2.5 py-1 text-xs font-bold text-stone-700 hover:bg-stone-100 disabled:opacity-35">↓</button>
+                      <button type="button" data-eq-cycle="${i}" class="rounded-full border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-900 hover:bg-amber-100">Status</button>
+                      <button type="button" data-eq-edit="${i}" class="rounded-full border border-sky-200 bg-sky-50 px-2.5 py-1 text-xs font-bold text-sky-800 hover:bg-sky-100">Bearbeiten</button>
+                      <button type="button" data-eq-del="${i}" class="rounded-full border border-rose-200 bg-rose-50 px-2.5 py-1 text-xs font-bold text-rose-700 hover:bg-rose-100">Löschen</button>
+                    </div>
+                  </div>
+                `;
+              }).join('') : `<div class="rounded-2xl border border-dashed border-stone-300 bg-white/70 p-4 text-center text-xs text-stone-500">Noch keine Ausstattung eingetragen.</div>`}
+            </div>
+            <form id="admin-eq-form" class="grid gap-3 rounded-2xl border ${isEdit ? 'border-amber-300 bg-amber-50/40' : 'border-stone-200 bg-white'} p-4 sm:grid-cols-2">
+              <div class="font-bold text-stone-900 sm:col-span-2">${isEdit ? 'Ausstattungs-Karte bearbeiten' : 'Neue Ausstattungs-Karte anlegen'}</div>
+              <input name="tag" value="${esc(eq.tag)}" placeholder="Kategorie (z. B. Fertigung, Löten, CAD)" required class="${inputCls}" />
+              <select name="status" class="${inputCls}">
+                <option value="geplant" ${eq.status === 'geplant' ? 'selected' : ''}>Offen / Ziel</option>
+                <option value="finanziert" ${eq.status === 'finanziert' ? 'selected' : ''}>Läuft / Startet</option>
+                <option value="vorhanden" ${eq.status === 'vorhanden' ? 'selected' : ''}>Vorhanden</option>
+              </select>
+              <input name="title" value="${esc(eq.title)}" placeholder="Titel (z. B. Bambu Lab A1)" required class="${inputCls} sm:col-span-2" />
+              <textarea name="desc" placeholder="Kurze Beschreibung" rows="2" required class="${inputCls} sm:col-span-2">${esc(eq.desc)}</textarea>
+              <p class="text-[11px] text-stone-500 sm:col-span-2">Das Symbol wählt die Seite automatisch aus Kategorie/Titel: <em>Druck/Filament</em> (Würfel), <em>Löt/Repair/Werkzeug</em> (Schraubenschlüssel), <em>CAD/Laptop/PC</em> (Laptop), sonst Werkbank.</p>
+              <div class="flex flex-wrap justify-end gap-2 sm:col-span-2">
+                ${isEdit ? `<button type="button" id="admin-eq-cancel" class="rounded-full border border-stone-300 bg-white px-4 py-2 text-xs font-bold text-stone-700 hover:bg-stone-50">Abbrechen</button>` : ''}
+                <button type="submit" class="rounded-full bg-emerald-700 px-5 py-2 font-bold text-white hover:bg-emerald-800">${isEdit ? 'Änderungen speichern' : 'Hinzufügen'}</button>
+              </div>
+            </form>
+          `;
+          box.querySelectorAll('[data-eq-up]').forEach((b) => b.addEventListener('click', () => {
+            const i = Number(b.dataset.eqUp);
+            if (i <= 0) return;
+            [data.equipment[i - 1], data.equipment[i]] = [data.equipment[i], data.equipment[i - 1]];
+            editingEquipmentIndex = null;
+            saveDraft(); renderAll(); renderAdminTab();
+          }));
+          box.querySelectorAll('[data-eq-down]').forEach((b) => b.addEventListener('click', () => {
+            const i = Number(b.dataset.eqDown);
+            if (i >= data.equipment.length - 1) return;
+            [data.equipment[i + 1], data.equipment[i]] = [data.equipment[i], data.equipment[i + 1]];
+            editingEquipmentIndex = null;
+            saveDraft(); renderAll(); renderAdminTab();
+          }));
+          box.querySelectorAll('[data-eq-cycle]').forEach((b) => b.addEventListener('click', () => {
+            const order = ['geplant', 'finanziert', 'vorhanden'];
+            const item = data.equipment[Number(b.dataset.eqCycle)];
+            item.status = order[(order.indexOf(item.status) + 1) % order.length];
+            saveDraft(); renderAll(); renderAdminTab();
+          }));
+          box.querySelectorAll('[data-eq-edit]').forEach((b) => b.addEventListener('click', () => {
+            editingEquipmentIndex = Number(b.dataset.eqEdit);
+            renderAdminTab();
+            box.querySelector('#admin-eq-form')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }));
+          box.querySelectorAll('[data-eq-del]').forEach((b) => b.addEventListener('click', () => {
+            const idx = Number(b.dataset.eqDel);
+            data.equipment.splice(idx, 1);
+            if (editingEquipmentIndex === idx) editingEquipmentIndex = null;
+            else if (editingEquipmentIndex !== null && idx < editingEquipmentIndex) editingEquipmentIndex -= 1;
+            saveDraft(); renderAll(); renderAdminTab();
+          }));
+          box.querySelector('#admin-eq-cancel')?.addEventListener('click', () => {
+            editingEquipmentIndex = null;
+            renderAdminTab();
+          });
+          box.querySelector('#admin-eq-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            const entry = {
+              tag: String(fd.get('tag') || '').trim(),
+              title: String(fd.get('title') || '').trim(),
+              desc: String(fd.get('desc') || '').trim(),
+              status: String(fd.get('status') || 'geplant')
+            };
+            if (isEdit) {
+              data.equipment[editingEquipmentIndex] = entry;
+              editingEquipmentIndex = null;
+              showToast('Ausstattungs-Karte aktualisiert.');
+            } else {
+              data.equipment.push(entry);
+              showToast('Ausstattungs-Karte hinzugefügt.');
+            }
+            saveDraft(); renderAll(); renderAdminTab();
+          });
+        }
+
+        else if (activeAdminTab === 'roadmap') {
+          box.innerHTML = `
+            <div class="mb-5 space-y-2">
+              ${(data.roadmap || []).map((r, i) => `
+                <div class="flex items-center justify-between gap-3 rounded-2xl border border-stone-200 bg-white px-4 py-3">
+                  <div class="min-w-0">
+                    <div class="truncate font-bold text-stone-900">${esc(r.title)}</div>
+                    <div class="text-xs text-stone-500">${esc(r.phase)} • ${esc(r.date)} • ${esc(statusStyles[r.status]?.label || r.status)}</div>
+                  </div>
+                  <div class="flex shrink-0 gap-1.5">
+                    <button type="button" data-rm-cycle="${i}" class="rounded-full border border-amber-300 bg-amber-50 px-3 py-1 text-xs font-bold text-amber-900 hover:bg-amber-100">Status</button>
+                    <button type="button" data-rm-del="${i}" class="rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-xs font-bold text-rose-700 hover:bg-rose-100">Löschen</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+            <form id="admin-rm-add" class="grid gap-3 rounded-2xl border border-stone-200 bg-white p-4 sm:grid-cols-2">
+              <div class="font-bold text-stone-900 sm:col-span-2">Neuen AG-Meilenstein anlegen</div>
+              <input name="phase" placeholder="z. B. Meilenstein 6" required class="${inputCls}" />
+              <input name="date" placeholder="z. B. März 2027" required class="${inputCls}" />
+              <input name="title" placeholder="Titel" required class="${inputCls} sm:col-span-2" />
+              <textarea name="desc" placeholder="Kurze Beschreibung" rows="2" required class="${inputCls} sm:col-span-2"></textarea>
+              <select name="status" class="${inputCls}">
+                <option value="planned">Geplant</option>
+                <option value="active">Läuft gerade</option>
+                <option value="done">Erledigt</option>
+              </select>
+              <button type="submit" class="rounded-full bg-emerald-700 px-5 py-2.5 font-bold text-white hover:bg-emerald-800">Hinzufügen</button>
+            </form>
+          `;
+          box.querySelectorAll('[data-rm-cycle]').forEach((b) => b.addEventListener('click', () => {
+            const order = ['planned', 'active', 'done'];
+            const item = data.roadmap[Number(b.dataset.rmCycle)];
+            item.status = order[(order.indexOf(item.status) + 1) % order.length];
+            saveDraft(); renderAll(); renderAdminTab();
+          }));
+          box.querySelectorAll('[data-rm-del]').forEach((b) => b.addEventListener('click', () => {
+            data.roadmap.splice(Number(b.dataset.rmDel), 1);
+            saveDraft(); renderAll(); renderAdminTab();
+          }));
+          box.querySelector('#admin-rm-add').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            data.roadmap.push({
+              id: 'r' + Date.now(),
+              phase: String(fd.get('phase') || '').trim(),
+              date: String(fd.get('date') || '').trim(),
+              title: String(fd.get('title') || '').trim(),
+              desc: String(fd.get('desc') || '').trim(),
+              status: String(fd.get('status') || 'planned')
+            });
+            saveDraft(); renderAll(); renderAdminTab();
+            showToast('Meilenstein hinzugefügt.');
+          });
+        }
+
+        else if (activeAdminTab === 'projects') {
+          box.innerHTML = `
+            <div class="mb-5 space-y-2">
+              ${(data.projects || []).map((p, i) => `
+                <div class="flex items-center justify-between gap-3 rounded-2xl border border-stone-200 bg-white px-4 py-3">
+                  <div class="min-w-0">
+                    <div class="truncate font-bold text-stone-900">${esc(p.title)}</div>
+                    <div class="truncate text-xs text-stone-500">${esc(catLabels[p.category] || p.category)} • ${esc(p.mediaType)} • ${esc(p.mediaUrl || 'Platzhalter')}</div>
+                  </div>
+                  <button type="button" data-p-del="${i}" class="shrink-0 rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-xs font-bold text-rose-700 hover:bg-rose-100">Löschen</button>
+                </div>
+              `).join('')}
+            </div>
+            <form id="admin-p-add" class="grid gap-3 rounded-2xl border border-stone-200 bg-white p-4 sm:grid-cols-2">
+              <div class="font-bold text-stone-900 sm:col-span-2">Neues Projekt / Video hinzufügen</div>
+              <input name="title" placeholder="Projektname" required class="${inputCls} sm:col-span-2" />
+              <select name="category" class="${inputCls}">
+                <option value="3d">3D-Druck</option>
+                <option value="repair">Reparatur</option>
+                <option value="school">Schulalltag</option>
+                <option value="video">Video</option>
+              </select>
+              <select name="mediaType" class="${inputCls}">
+                <option value="image">Bild (JPG/PNG/WebP)</option>
+                <option value="video">Video (YouTube oder MP4)</option>
+              </select>
+              <input name="mediaUrl" placeholder="images/foto.jpg oder YouTube-Link / videos/clip.mp4" class="${inputCls} sm:col-span-2" />
+              <input name="date" placeholder="z. B. Jan. 2027" class="${inputCls}" />
+              <input name="credit" placeholder="z. B. 3D-Druck AG" class="${inputCls}" />
+              <input name="specs" placeholder="Material / Details (z. B. PETG • 2h Druck)" class="${inputCls} sm:col-span-2" />
+              <textarea name="summary" placeholder="Kurzbeschreibung" rows="2" required class="${inputCls} sm:col-span-2"></textarea>
+              <button type="submit" class="rounded-full bg-emerald-700 px-5 py-2.5 font-bold text-white hover:bg-emerald-800 sm:col-span-2">Projekt speichern</button>
+            </form>
+          `;
+          box.querySelectorAll('[data-p-del]').forEach((b) => b.addEventListener('click', () => {
+            data.projects.splice(Number(b.dataset.pDel), 1);
+            saveDraft(); renderAll(); renderAdminTab();
+          }));
+          box.querySelector('#admin-p-add').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            data.projects.unshift({
+              id: 'p' + Date.now(),
+              title: String(fd.get('title') || '').trim(),
+              category: String(fd.get('category') || '3d'),
+              mediaType: String(fd.get('mediaType') || 'image'),
+              mediaUrl: String(fd.get('mediaUrl') || '').trim(),
+              date: String(fd.get('date') || '').trim(),
+              credit: String(fd.get('credit') || '').trim(),
+              specs: String(fd.get('specs') || '').trim(),
+              summary: String(fd.get('summary') || '').trim()
+            });
+            saveDraft(); renderAll(); renderAdminTab();
+            showToast('Projekt hinzugefügt.');
+          });
+        }
+
+        else if (activeAdminTab === 'wall') {
+          box.innerHTML = `
+            <div class="mb-5 space-y-2">
+              ${(data.wallOfFame || []).map((w, i) => `
+                <div class="flex items-center justify-between gap-3 rounded-2xl border border-stone-200 bg-white px-4 py-3">
+                  <div class="min-w-0">
+                    <div class="truncate font-bold text-stone-900">${esc(w.name)}</div>
+                    <div class="truncate text-xs text-stone-500">${esc(tierLabels[w.tier] || w.tier)} • ${esc(w.color)} • ${esc(w.badge || '')}</div>
+                  </div>
+                  <button type="button" data-w-del="${i}" class="shrink-0 rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-xs font-bold text-rose-700 hover:bg-rose-100">Löschen</button>
+                </div>
+              `).join('')}
+            </div>
+            <form id="admin-w-add" class="grid gap-3 rounded-2xl border border-stone-200 bg-white p-4 sm:grid-cols-2">
+              <div class="font-bold text-stone-900 sm:col-span-2">Neuen Ziegel auf die Wall of Fame setzen</div>
+              <p class="text-xs font-semibold text-amber-800 sm:col-span-2">Nur Namen eintragen, bei denen die Einwilligung zur Nennung vorliegt!</p>
+              <input name="name" placeholder="Name / Firma (z. B. Familie K.)" required class="${inputCls}" />
+              <input name="badge" placeholder="Badge (z. B. GoFundMe / Sachspende)" class="${inputCls}" />
+              <select name="tier" class="${inputCls}">
+                <option value="platin">Werkbank-Partner (4 Noppen)</option>
+                <option value="amber">Technik-Pate (3 Noppen)</option>
+                <option value="mint" selected>Ziegel-Pate (2 Noppen)</option>
+                <option value="slate">Supporter (2 Noppen)</option>
+              </select>
+              <select name="color" class="${inputCls}">
+                <option value="gold">Sonnengelb / Gold</option>
+                <option value="amber">Orange / Amber</option>
+                <option value="emerald" selected>Mint / Grün</option>
+                <option value="cyan">Himmelblau / Cyan</option>
+                <option value="violet">Lavendel / Violett</option>
+                <option value="rose">Rosé / Rot</option>
+                <option value="slate">Stein / Grau</option>
+              </select>
+              <input name="message" placeholder="Optionale Botschaft" class="${inputCls} sm:col-span-2" />
+              <input name="date" placeholder="z. B. Dez. 2026" class="${inputCls}" />
+              <button type="submit" class="rounded-full bg-emerald-700 px-5 py-2.5 font-bold text-white hover:bg-emerald-800">Ziegel hinzufügen</button>
+            </form>
+          `;
+          box.querySelectorAll('[data-w-del]').forEach((b) => b.addEventListener('click', () => {
+            data.wallOfFame.splice(Number(b.dataset.wDel), 1);
+            saveDraft(); renderAll(); renderAdminTab();
+          }));
+          box.querySelector('#admin-w-add').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fd = new FormData(e.target);
+            const tierVal = String(fd.get('tier') || 'mint');
+            data.wallOfFame.unshift({
+              id: 'w' + Date.now(),
+              name: String(fd.get('name') || '').trim(),
+              badge: String(fd.get('badge') || '').trim() || tierLabels[tierVal],
+              tier: tierVal,
+              color: String(fd.get('color') || 'emerald'),
+              message: String(fd.get('message') || '').trim(),
+              date: String(fd.get('date') || '').trim()
+            });
+            saveDraft(); renderAll(); renderAdminTab();
+            showToast('Sponsor-Ziegel eingetragen!');
+          });
+        }
+
+        else if (activeAdminTab === 'export') {
+          const pretty = JSON.stringify(data, null, 2);
+          box.innerHTML = `
+            <p class="mb-3 leading-relaxed text-stone-600">
+              So gehen deine Änderungen für <strong class="text-stone-900">alle Besucher auf GitHub/Netlify</strong> live: Lade die fertige <code class="rounded bg-amber-100 px-1 text-amber-900">site-data.json</code> herunter und tausche sie im GitHub-Repo aus – oder kopiere den Inhalt direkt in den GitHub-Browser-Editor.
+            </p>
+            <textarea id="export-json" readonly rows="12" class="w-full rounded-2xl border border-stone-300 bg-white p-3.5 font-mono text-xs text-stone-800">${esc(pretty)}</textarea>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <button type="button" id="download-json-btn" class="rounded-full bg-emerald-700 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-800">site-data.json herunterladen</button>
+              <button type="button" id="copy-json-btn" class="rounded-full bg-amber-400 px-4 py-2 text-xs font-extrabold text-stone-950 hover:bg-amber-300">JSON für GitHub kopieren</button>
+              <button type="button" id="import-json-btn" class="rounded-full border border-stone-300 bg-white px-4 py-2 text-xs font-bold text-stone-700 hover:bg-stone-50">site-data.json laden</button>
+              <button type="button" id="reset-local-btn" class="ml-auto rounded-full border border-rose-200 bg-rose-50 px-4 py-2 text-xs font-bold text-rose-700 hover:bg-rose-100">Entwurf verwerfen</button>
+            </div>
+          `;
+          box.querySelector('#download-json-btn').addEventListener('click', () => {
+            const blob = new Blob([pretty], { type: 'application/json;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'site-data.json';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('site-data.json heruntergeladen.');
+          });
+          box.querySelector('#copy-json-btn').addEventListener('click', async () => {
+            try {
+              await navigator.clipboard.writeText(pretty);
+              showToast('JSON in Zwischenablage kopiert!');
+            } catch (_) {
+              box.querySelector('#export-json').select();
+              document.execCommand('copy');
+              showToast('JSON kopiert!');
+            }
+          });
+          box.querySelector('#import-json-btn').addEventListener('click', triggerJsonPicker);
+          box.querySelector('#reset-local-btn').addEventListener('click', () => {
+            clearDraft();
+            editingEquipmentIndex = null;
+            if (liveData) {
+              data = normalizeData(liveData);
+              showBanner(null);
+            } else {
+              data = normalizeData(EMPTY_DATA);
+              showBanner('file-fallback');
+            }
+            renderAll();
+            renderAdminTab();
+            showToast('Lokalen Entwurf verworfen.');
+          });
+        }
+      }
+
+      // JSON-Datei manuell einlesen (hilfreich bei lokaler file://-Vorschau)
+      document.getElementById('json-file-input').addEventListener('change', (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const text = String(reader.result || '');
+            const parsed = JSON.parse(text);
+            liveRaw = text.trim();
+            liveData = normalizeData(parsed);
+            data = normalizeData(parsed);
+            editingEquipmentIndex = null;
+            clearDraft();
+            showBanner(null);
+            renderAll();
+            if (document.getElementById('admin-dialog').open) renderAdminTab();
+            showToast(`${file.name} geladen!`);
+          } catch (err) {
+            showToast('JSON ungültig – bitte Kommas/Anführungszeichen prüfen.');
+            console.error(err);
+          }
+        };
+        reader.readAsText(file, 'utf-8');
+        e.target.value = '';
+      });
+
+      // Events
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+      });
+      document.querySelectorAll('#mobile-menu a').forEach((a) => {
+        a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+      });
+
+      document.getElementById('wall-search').addEventListener('input', renderWall);
+      document.getElementById('wall-tier-filter').addEventListener('change', renderWall);
+
+      document.getElementById('share-btn').addEventListener('click', async () => {
+        const shareData = { title: data.meta.brand, text: 'Unterstütze unsere offene 3D-Druck- & Reparatur-Werkstatt in Geislingen!', url: data.meta.gofundmeUrl };
+        try {
+          if (navigator.share) await navigator.share(shareData);
+          else { await navigator.clipboard.writeText(data.meta.gofundmeUrl); showToast('GoFundMe-Link kopiert!'); }
+        } catch (_) {}
+      });
+
+      document.querySelectorAll('[data-open-dialog]').forEach((btn) => {
+        btn.addEventListener('click', () => document.getElementById(btn.dataset.openDialog).showModal());
+      });
+      document.querySelectorAll('dialog [data-close-dialog]').forEach((btn) => {
+        btn.addEventListener('click', () => btn.closest('dialog').close());
+      });
+      document.querySelectorAll('dialog').forEach((dlg) => {
+        dlg.addEventListener('click', (e) => {
+          if (e.target === dlg) dlg.close();
+        });
+      });
+      document.getElementById('project-dialog').addEventListener('close', () => {
+        document.getElementById('project-dialog-body').innerHTML = '';
+      });
+
+      const openAdmin = () => {
+        editingEquipmentIndex = null;
+        renderAdminTab();
+        document.getElementById('admin-dialog').showModal();
+      };
+      document.getElementById('open-admin-btn').addEventListener('click', openAdmin);
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 'e') {
+          e.preventDefault();
+          openAdmin();
+        }
+      });
+      document.querySelectorAll('.admin-tab').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeAdminTab = btn.dataset.adminTab;
+          editingEquipmentIndex = null;
+          renderAdminTab();
+        });
+      });
+
+      // Start: externe site-data.json ohne veralteten Cache laden
+      async function init() {
+        renderAll();
+        const isFileProtocol = location.protocol === 'file:';
+        const draft = readDraft();
+
+        try {
+          const res = await fetch(DATA_URL, { cache: 'no-store' });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const text = await res.text();
+          liveRaw = text.trim();
+          liveData = normalizeData(JSON.parse(text));
+
+          if (draft?.data) {
+            if (draft.baseRaw === liveRaw) {
+              data = normalizeData(draft.data);
+              showBanner('draft-active');
+            } else {
+              data = normalizeData(liveData);
+              showBanner('stale-draft');
+            }
+          } else {
+            data = normalizeData(liveData);
+            showBanner(null);
+          }
+          renderAll();
+        } catch (err) {
+          console.warn('Konnte site-data.json nicht direkt laden:', err);
+          if (draft?.data) {
+            data = normalizeData(draft.data);
+            renderAll();
+            showBanner('draft-active');
+          } else {
+            showBanner(isFileProtocol ? 'file-fallback' : 'fetch-error');
+          }
+        }
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>
