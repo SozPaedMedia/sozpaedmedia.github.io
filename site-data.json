@@ -3,7 +3,6 @@
     "brand": "Soziale MINT-Werkstatt",
     "subbrand": "3D-Druck AG • Michelberg-Gymnasium & Schubart-Realschule",
     "badge": "Schulsozialarbeit • Michelberg-Gymnasium & Schubart-Realschule",
-    "city": "Geislingen an der Steige",
     "statusDate": "17.12.2026",
     "gofundmeUrl": "https://gofund.me/14efedac2",
     "contactEmail": "fabian.teimel@geislingen.de",
@@ -14,17 +13,42 @@
     "heroHeadline": "Selber bauen statt wegwerfen: unsere offene 3D- & Reparatur-Werkstatt.",
     "heroText": "In unserer schuleigenen Werkstatt tüfteln Jugendliche klassen- und schulübergreifend mit 3D-Druckern, Lötstationen und CAD. Ohne Hürden, ohne Geldbeutel-Druck – getragen von der Schulsozialarbeit, engagierten Schülern und Kooperation mit Vereinen und Firmen.",
     "stats": [
-      { "label": "Drucker im Einsatz", "value": "1 (Ziel: 3)" },
-      { "label": "Schulen am Campus", "value": "2" },
-      { "label": "Reparierte Geräte", "value": "6+" },
-      { "label": "Gedruckte Sponsor-Ziegel", "value": "Start läuft" }
-    ]
+      {
+        "label": "Drucker im Einsatz",
+        "value": "1 (Ziel: 3)"
+      },
+      {
+        "label": "Schulen am Campus",
+        "value": "2"
+      },
+      {
+        "label": "Reparierte Geräte",
+        "value": "6+"
+      },
+      {
+        "label": "Gedruckte Sponsor-Ziegel",
+        "value": "Start läuft"
+      }
+    ],
+    "city": "Geislingen an der Steige"
   },
   "milestones": [
-    { "amount": 500, "label": "Filament & Werkzeug" },
-    { "amount": 1500, "label": "Lötplätze & 2. Drucker" },
-    { "amount": 2500, "label": "CAD-Arbeitsplätze" },
-    { "amount": 5000, "label": "Vollausbau Werkstatt" }
+    {
+      "amount": 500,
+      "label": "Filament & Werkzeug"
+    },
+    {
+      "amount": 1500,
+      "label": "Lötplätze & 2. Drucker"
+    },
+    {
+      "amount": 2500,
+      "label": "CAD-Arbeitsplätze"
+    },
+    {
+      "amount": 5000,
+      "label": "Vollausbau Werkstatt"
+    }
   ],
   "equipment": [
     {
@@ -37,7 +61,7 @@
       "title": "Lötplätze & Messtechnik",
       "desc": "Geregelte Lötstationen, Multimeter, Absaugung und Schraubendreher-Sets für Controller- und Kleingeräte-Reparaturen.",
       "status": "geplant",
-      "tag": "Reparatur"
+      "tag": "Repair-Café"
     },
     {
       "title": "CAD-Arbeitsplätze",
@@ -103,7 +127,7 @@
       "mediaUrl": "images/musterziegel.jpg",
       "summary": "Personalisierte, klemmbaustein-kompatible Steine mit Name oder Logo. Jeder Unterstützer-Ziegel wächst in unserer echten Werkstattwand mit.",
       "specs": "PETG / PLA • 0,20 mm Schicht • Eigenkonstruktion (OpenSCAD)",
-      "credit": "3D-Druck AG",
+      "credit": "3D-Druck AG • Beispielbild-Platzhalter",
       "date": "Dez. 2026"
     },
     {
@@ -114,7 +138,7 @@
       "mediaUrl": "images/stickdrift.jpg",
       "summary": "Statt einen kaputten Gamecontroller für 70 € neu zu kaufen: öffnen, Kontakte prüfen, Stick-Modul wechseln und wieder zocken.",
       "specs": "Lötplatz • Feinmechanik • Kooperation Vereine und Firmen",
-      "credit": "Werkstatt-Team",
+      "credit": "Werkstatt-Team • Beispiel-Eintrag",
       "date": "Herbst 2026"
     },
     {
@@ -125,7 +149,7 @@
       "mediaUrl": "images/alltagshelfer.jpg",
       "summary": "Abgebrochene Halterungen, Schutzkappen oder individuelle Reglerknöpfe: ausmessen, nachkonstruieren und passgenau drucken.",
       "specs": "Tinkercad / OpenSCAD • FDM-Druck • Nachhaltigkeit live",
-      "credit": "Schülerprojekt",
+      "credit": "Schülerprojekt • Beispiel-Eintrag",
       "date": "2026"
     },
     {
@@ -142,54 +166,63 @@
   ],
   "wallOfFame": [
     {
-      "id": "w1",
-      "name": "Häcker Eisenwaren",
-      "tier": "platin",
-      "color": "gold",
-      "badge": "Werkzeug-Partner",
-      "message": "Wir finden es toll, wenn sich junge Menschen für handwerkliche und technische Tätigkeit begeistern",
-      "date": "Dez. 2026"
-    },
-    {
       "id": "w1797513863292",
       "name": "Volksbank Göppingen e.G.",
-      "badge": "250 €",
-      "tier": "amber",
-      "color": "cyan",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513694668",
-      "name": "Familie Angelus",
-      "badge": "150 €",
-      "tier": "amber",
-      "color": "violet",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513757679",
-      "name": "Philipp Gorges",
-      "badge": "100 €",
+      "badge": "250€",
       "tier": "mint",
-      "color": "emerald",
+      "color": "cyan",
       "message": "",
       "date": "Dez. 2026"
     },
     {
       "id": "w1797513830493",
       "name": "Nina Muckert",
-      "badge": "50 €",
+      "badge": "50€",
       "tier": "slate",
       "color": "gold",
       "message": "",
       "date": "Dez. 2026"
     },
     {
+      "id": "w1797513789846",
+      "name": "Natalie Teixeira",
+      "badge": "25€",
+      "tier": "slate",
+      "color": "rose",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513757679",
+      "name": "Philipp Gorges",
+      "badge": "100€",
+      "tier": "slate",
+      "color": "emerald",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513722941",
+      "name": "Familie Czermin",
+      "badge": "20€",
+      "tier": "slate",
+      "color": "gold",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
+      "id": "w1797513694668",
+      "name": "Familie Angelus",
+      "badge": "150€",
+      "tier": "slate",
+      "color": "violet",
+      "message": "",
+      "date": "Dez. 2026"
+    },
+    {
       "id": "w1797513655968",
       "name": "Familie Bolzmann",
-      "badge": "50 €",
+      "badge": "50€",
       "tier": "slate",
       "color": "amber",
       "message": "",
@@ -198,28 +231,19 @@
     {
       "id": "w1797513626996",
       "name": "Intersport Britzelmayer",
-      "badge": "50 €",
+      "badge": "50€",
       "tier": "slate",
       "color": "cyan",
       "message": "",
       "date": "Dez. 2026"
     },
     {
-      "id": "w1797513789846",
-      "name": "Natalie Teixeira",
-      "badge": "25 €",
-      "tier": "slate",
-      "color": "rose",
-      "message": "",
-      "date": "Dez. 2026"
-    },
-    {
-      "id": "w1797513722941",
-      "name": "Familie Czermin",
-      "badge": "20 €",
-      "tier": "slate",
+      "id": "w1",
+      "name": "Häcker Eisenwaren",
+      "tier": "platin",
       "color": "gold",
-      "message": "",
+      "badge": "Werkzeugk-Partner",
+      "message": "Wir finden es toll, wenn sich junge Menschen für handwerkliche und technsiche Tätigkeit begeistern",
       "date": "Dez. 2026"
     }
   ]
