@@ -153,15 +153,15 @@
       "date": "2026"
     },
     {
-      "id": "p4",
-      "title": "Drucker-Zeitraffer (Video-Platzhalter)",
+     "id": "p4",
+      "title": "Controller-Reparatur: Stick-Tausch",
       "category": "video",
       "mediaType": "video",
-      "mediaUrl": "",
-      "summary": "Hier kannst du einfach einen YouTube-Link (wird datenschutzfreundlich über youtube-nocookie eingebunden) oder eine lokale Datei wie videos/timelapse.mp4 hinterlegen.",
-      "specs": "MP4 / YouTube • Datenschutz-Einbettung",
-      "credit": "AG-Doku • Video noch verknüpfen",
-      "date": "Demnächst"
+      "mediaUrl": "videos/stickdrift-video.mp4",
+      "summary": "Kurzer Einblick aus der Schülerperspektive: geöffneter PS5-Controller, Platine auf der grünen Arbeitsunterlage und das passende Werkzeug direkt griffbereit.",
+      "specs": "MP4-Clip • Lokal eingebunden (ohne YouTube-Tracking)",
+      "credit": "3D-Druck AG • KI-Visualisierung",
+      "date": "Dez. 2026"
     }
   ],
   "wallOfFame": [
