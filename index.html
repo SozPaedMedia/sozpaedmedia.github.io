@@ -931,7 +931,9 @@
           const isVideo = p.mediaType === 'video' || p.category === 'video';
           const fallbackLabel = isVideo ? 'Video-Platzhalter' : (p.title || 'Bild folgt');
           const imgSrc = p.mediaType === 'image' && safeUrl(p.mediaUrl)
-            ? safeUrl(p.mediaUrl)
+          ? safeUrl(p.mediaUrl)
+          : (isVideo && safeUrl(p.posterUrl))
+            ? safeUrl(p.posterUrl)
             : placeholderSvg(fallbackLabel);
 
           return `
