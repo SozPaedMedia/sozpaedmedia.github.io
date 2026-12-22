@@ -153,11 +153,12 @@
       "date": "2026"
     },
     {
-     "id": "p4",
+      "id": "p4",
       "title": "Controller-Reparatur: Stick-Tausch",
       "category": "video",
       "mediaType": "video",
-      "mediaUrl": "videos/stickdrift-video.mp4",
+      "mediaUrl": "videos/stickdrift-clip.mp4",
+      "posterUrl": "images/stickdrift-vorschau.jpg",
       "summary": "Kurzer Einblick aus der Schülerperspektive: geöffneter PS5-Controller, Platine auf der grünen Arbeitsunterlage und das passende Werkzeug direkt griffbereit.",
       "specs": "MP4-Clip • Lokal eingebunden (ohne YouTube-Tracking)",
       "credit": "3D-Druck AG • KI-Visualisierung",
