@@ -7,9 +7,9 @@
     "gofundmeUrl": "https://gofund.me/14efedac2",
     "contactEmail": "fabian.teimel@geislingen.de",
     "association": "Verein der Freunde des Michelberg-Gymnasiums Geislingen e. V.",
-    "raised": 970,
+    "raised": 1020,
     "goal": 5000,
-    "donors": 15,
+    "donors": 16,
     "heroHeadline": "Selber bauen statt wegwerfen: unsere offene 3D- & Reparatur-Werkstatt.",
     "heroText": "In unserer schuleigenen Werkstatt tüfteln Jugendliche klassen- und schulübergreifend mit 3D-Druckern, Lötstationen und CAD. Ohne Hürden, ohne Geldbeutel-Druck – getragen von der Schulsozialarbeit, engagierten Schülern und Kooperation mit Vereinen und Firmen.",
     "stats": [
@@ -166,6 +166,15 @@
     }
   ],
   "wallOfFame": [
+    {
+      "id": "w1798281505444",
+      "name": "Der Wald",
+      "badge": "50€",
+      "tier": "slate",
+      "color": "emerald",
+      "message": "Tolles Projekt und ein Weg in die richtige Richtung",
+      "date": "Dez. 26"
+    },
     {
       "id": "w1798278988738",
       "name": "Sabine Probst",
