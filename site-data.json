@@ -167,6 +167,15 @@
   ],
   "wallOfFame": [
     {
+      "id": "w1798278875365",
+      "name": "Sabine Probst",
+      "badge": "50€",
+      "tier": "slate",
+      "color": "violet",
+      "message": "",
+      "date": "Dez. 26"
+    },
+    {
       "id": "w1797929879126",
       "name": "Jan Brändle",
       "badge": "25€",
